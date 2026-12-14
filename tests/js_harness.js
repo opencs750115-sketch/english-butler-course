@@ -181,5 +181,23 @@ async function run(opts) {
     r.click(all(r.root, (e) => e.className === "finish")[0]);
     out.saveOk = r.els.status.textContent;
   }
+  // 9. T20261215-03 F3：完成本課切換兩次（儲存失敗、localStorage 整個不能用、儲存正常）
+  {
+    const toggle = async (opts) => {
+      const r = await run(Object.assign({ no: 6 }, opts));
+      const fin = all(r.root, (e) => e.className === "finish")[0];
+      const steps = [];
+      for (let i = 0; i < 2; i++) {
+        r.click(fin);
+        steps.push({ label: fin.textContent, status: r.els.status.textContent, saved: r.store["eb.v1.progress"] || null });
+      }
+      return steps;
+    };
+    out.finishToggle = {
+      setFails: await toggle({ setFails: true }),
+      storageThrows: await toggle({ storageThrows: true }),
+      ok: await toggle({}),
+    };
+  }
   process.stdout.write(JSON.stringify(out));
 })().catch((e) => { process.stdout.write(JSON.stringify({ fatal: String(e && e.stack || e) })); });

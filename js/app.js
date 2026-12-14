@@ -208,18 +208,27 @@
       main.appendChild(sec);
     });
 
-    var fin = el("button", "finish", p.done[String(no)] ? "這課已完成（再按一次取消）" : "完成本課");
+    /* 完成狀態另存在記憶體 finDone：儲存失敗時 loadProgress() 讀不回剛才的切換，
+     * 若仍以讀回的值切換，會一直顯示「已完成」而無法取消。儲存正常時仍以讀回的值為準（行為不變）。 */
+    var finDone = !!p.done[String(no)];
+    var fin = el("button", "finish", finDone ? "這課已完成（再按一次取消）" : "完成本課");
     fin.type = "button";
     fin.addEventListener("click", function () {
       var cur = loadProgress();
-      cur.done[String(no)] = !cur.done[String(no)];
+      var base = saveFailed ? finDone : !!cur.done[String(no)];
+      finDone = !base;
+      cur.done[String(no)] = finDone;
       var ok = saveProgress(cur);
-      fin.textContent = cur.done[String(no)] ? "這課已完成（再按一次取消）" : "完成本課";
-      if (cur.done[String(no)]) {
-        showStatus(ok ? "做得好！記得回管家的今日任務按 Close。"
-                      : "這課上完了！記得回管家的今日任務按 Close。");
+      if (ok) {
+        fin.textContent = finDone ? "這課已完成（再按一次取消）" : "完成本課";
       } else {
-        showStatus("");
+        fin.textContent = finDone ? "這課已完成（這次沒有保存，再按一次取消）" : "完成本課（已取消，這次沒有保存）";
+      }
+      if (finDone) {
+        showStatus(ok ? "做得好！記得回管家的今日任務按 Close。"
+                      : "這課上完了！這次沒有保存，記得回管家的今日任務按 Close。");
+      } else {
+        showStatus(ok ? "" : "已取消完成，這次沒有保存。");
       }
     });
     main.appendChild(fin);

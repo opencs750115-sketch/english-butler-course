@@ -84,6 +84,30 @@ class JsBehaviorTest(unittest.TestCase):
         self.assertIn("做得好", self.out["saveOk"])
         self.assertNotIn("無法儲存", self.out["saveOk"])
 
+    def test_finish_toggles_twice_when_save_fails(self):
+        # T20261215-03 F3：儲存失敗時按兩次，已完成 → 未完成，且按鈕與狀態列說明這次沒有保存
+        for case in ("setFails", "storageThrows"):
+            first, second = self.out["finishToggle"][case]
+            self.assertEqual(first["label"], "這課已完成（這次沒有保存，再按一次取消）", case)
+            self.assertIn("這次沒有保存", first["status"], case)
+            self.assertIn("無法儲存進度", first["status"], case)
+            self.assertNotIn("做得好", first["status"], case)
+            self.assertEqual(second["label"], "完成本課（已取消，這次沒有保存）", case)
+            self.assertIn("已取消完成，這次沒有保存。", second["status"], case)
+            self.assertIn("無法儲存進度", second["status"], case)
+            self.assertIsNone(first["saved"], case)
+            self.assertIsNone(second["saved"], case)
+
+    def test_finish_toggles_twice_when_save_ok(self):
+        # 儲存正常時行為不變
+        first, second = self.out["finishToggle"]["ok"]
+        self.assertEqual(first["label"], "這課已完成（再按一次取消）")
+        self.assertIn("做得好", first["status"])
+        self.assertTrue(json.loads(first["saved"])["done"]["6"])
+        self.assertEqual(second["label"], "完成本課")
+        self.assertEqual(second["status"], "")
+        self.assertFalse(json.loads(second["saved"])["done"]["6"])
+
 
 if __name__ == "__main__":
     unittest.main()

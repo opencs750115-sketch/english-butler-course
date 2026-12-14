@@ -172,6 +172,34 @@ class MobileUiTest(unittest.TestCase):
         self.assertIn('"顯示英文" : "遮住英文"', self.app)
         self.assertIn("listenRows.push(r)", self.app)
 
+    def seg_block(self, seg_type, next_type):
+        start = self.app.index('if (seg.type === "%s") {' % seg_type)
+        end = self.app.index('} else if (seg.type === "%s")' % next_type, start)
+        return self.app[start:end]
+
+    def test_listen_mask_button_appended(self):
+        # T20261215-03 F1：聽懂段建立的 mask-toggle 按鈕要 appendChild 到該段（沒有 Node.js 也能抓到漏掉）
+        block = self.seg_block("listen", "phonics")
+        m = re.search(r'var (\w+) = el\("button", "mask-toggle"', block)
+        self.assertIsNotNone(m, "聽懂段要建立 mask-toggle 按鈕")
+        name = m.group(1)
+        self.assertRegex(block, r"\bsec\.appendChild\(%s\)" % re.escape(name),
+                         "聽懂段的 mask-toggle 按鈕沒有加到該段")
+        self.assertLess(block.index("sec.appendChild(%s)" % name), block.index("seg.sentence_ids.forEach"),
+                        "遮罩按鈕要放在句子前面")
+
+    def test_finish_toggle_when_save_fails(self):
+        # T20261215-03 F3：儲存失敗時以記憶體狀態切換，並說明這次沒有保存；儲存正常時仍以讀回的值為準
+        start = self.app.index('fin.addEventListener("click"')
+        h = self.app[start:self.app.index("main.appendChild(fin)", start)]
+        self.assertIn("var base = saveFailed ? finDone : !!cur.done[String(no)];", h)
+        self.assertIn("finDone = !base;", h)
+        self.assertIn("cur.done[String(no)] = finDone;", h)
+        self.assertIn("這課已完成（這次沒有保存，再按一次取消）", h)
+        self.assertIn("完成本課（已取消，這次沒有保存）", h)
+        self.assertIn("已取消完成，這次沒有保存。", h)
+        self.assertIn("這次沒有保存，記得回管家", h)
+
     def test_review_masked(self):
         self.assertIn("itemRow(items[id], true)", self.app)
         self.assertIn('"顯示英文"', self.app)
