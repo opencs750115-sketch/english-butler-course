@@ -9,14 +9,30 @@ body {
   color: #222;
   background: #fafafa;
 }
-.wrap { width: 100%; max-width: 640px; margin: 0 auto; padding: 12px; }
+/* 底部留白：讓頁底的「完成本課」按鈕不被固定的狀態列擋住 */
+.wrap { width: 100%; max-width: 640px; margin: 0 auto; padding: 12px 12px 120px; }
 h1 { font-size: 1.4em; margin: 8px 0; }
 h2 { font-size: 1.1em; margin: 16px 0 6px; }
 h3 { font-size: 1em; margin: 12px 0 4px; }
 .meta, .note, .how, .foot { color: #555; font-size: 0.9em; }
 .note { border-left: 3px solid #c90; padding-left: 8px; }
 .tip { background: #fff7e0; padding: 8px; border-radius: 6px; font-size: 0.9em; }
-.status { min-height: 1.2em; color: #a40; font-size: 0.9em; }
+/* 狀態列固定在畫面底部，捲到頁底按按鈕時也看得到；沒有訊息時隱藏 */
+.status {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 10;
+  margin: 0;
+  padding: 10px 12px calc(10px + env(safe-area-inset-bottom));
+  background: #fff3e6;
+  border-top: 1px solid #e0b080;
+  color: #a40;
+  font-size: 0.95em;
+  white-space: pre-line;
+}
+.status:empty { display: none; }
 .seg { background: #fff; border-radius: 8px; padding: 10px; margin: 10px 0; }
 .item {
   display: flex;
@@ -61,3 +77,13 @@ button.finish { width: 100%; margin: 12px 0; background: #36c; color: #fff; }
 .tag.social { background: #e3ebfd; }
 .done { color: #080; font-size: 0.85em; }
 .nav a { margin-right: 16px; }
+/* 複習段：英文先遮住，看中文回想，按「顯示英文」再看答案 */
+.en.masked {
+  color: transparent;
+  background: #e6e6e6;
+  border-radius: 4px;
+  -webkit-user-select: none;
+  user-select: none;
+}
+button.reveal { background: #fff; }
+button:disabled { opacity: 0.5; }

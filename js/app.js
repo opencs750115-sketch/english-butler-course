@@ -16,29 +16,55 @@
     return e;
   }
 
-  /* ---------- 本機進度（localStorage，失敗時不當機） ---------- */
+  /* ---------- 本機進度（localStorage，失敗或資料壞掉時不當機） ---------- */
+  var SAVE_WARN = "這個瀏覽器無法儲存進度（可能是私密瀏覽），練習不受影響，但重新整理後勾選會消失。";
+  var saveFailed = false;
+
+  function isPlainObject(v) {
+    return !!v && typeof v === "object" && !Array.isArray(v);
+  }
+
+  /* 只接受 {done: {}, shadow: {}}；缺欄位、型別不對、JSON 壞掉都改用空的欄位 */
+  function normalizeProgress(p) {
+    var out = { done: {}, shadow: {} };
+    if (isPlainObject(p)) {
+      if (isPlainObject(p.done)) { out.done = p.done; }
+      if (isPlainObject(p.shadow)) { out.shadow = p.shadow; }
+    }
+    return out;
+  }
+
   function loadProgress() {
+    var raw = null;
     try {
-      var raw = window.localStorage.getItem(STORE_KEY);
-      var p = raw ? JSON.parse(raw) : null;
-      if (p && typeof p === "object") { return p; }
-    } catch (e) { /* 私密瀏覽等情況，改用空進度 */ }
-    return { done: {}, shadow: {} };
+      raw = window.localStorage.getItem(STORE_KEY);
+    } catch (e) { return normalizeProgress(null); }
+    try {
+      return normalizeProgress(raw ? JSON.parse(raw) : null);
+    } catch (e2) {
+      return normalizeProgress(null);
+    }
   }
 
   function saveProgress(p) {
     try {
-      window.localStorage.setItem(STORE_KEY, JSON.stringify(p));
+      window.localStorage.setItem(STORE_KEY, JSON.stringify(normalizeProgress(p)));
       return true;
     } catch (e) {
-      showStatus("這個瀏覽器無法儲存進度（可能是私密瀏覽），練習不受影響。");
+      saveFailed = true;
+      showStatus("");
       return false;
     }
   }
 
+  /* 狀態列固定在畫面底部；無法儲存的提示一旦出現就一直保留，不會被其他訊息蓋掉 */
   function showStatus(msg) {
     var s = $("status");
-    if (s) { s.textContent = msg || ""; }
+    if (!s) { return; }
+    var parts = [];
+    if (saveFailed) { parts.push(SAVE_WARN); }
+    if (msg) { parts.push(msg); }
+    s.textContent = parts.join("\n");
   }
 
   /* ---------- 點按事件：唯一呼叫發音的地方 ---------- */
@@ -60,12 +86,24 @@
     return b;
   }
 
-  function itemRow(item) {
+  function itemRow(item, masked) {
     var row = el("div", "item");
     var txt = el("div", "txt");
-    txt.appendChild(el("div", "en", item.en));
+    var en = el("div", masked ? "en masked" : "en", item.en);
+    if (masked) { en.setAttribute("aria-hidden", "true"); }
+    txt.appendChild(en);
     txt.appendChild(el("div", "zh", item.zh));
     row.appendChild(txt);
+    if (masked) {
+      var show = el("button", "reveal", "顯示英文");
+      show.type = "button";
+      show.addEventListener("click", function () {
+        en.className = "en";
+        en.removeAttribute("aria-hidden");
+        show.disabled = true;
+      });
+      row.appendChild(show);
+    }
     row.appendChild(sayButton(item.en));
     return row;
   }
@@ -132,7 +170,7 @@
         seg.examples.forEach(function (w) { sec.appendChild(itemRow({ en: w, zh: "" })); });
       } else if (seg.type === "review") {
         sec.appendChild(el("p", "from", "來自第 " + seg.from_lessons.join("、") + " 課"));
-        seg.item_ids.forEach(function (id) { sec.appendChild(itemRow(items[id])); });
+        seg.item_ids.forEach(function (id) { sec.appendChild(itemRow(items[id], true)); });
       } else if (seg.type === "shadow") {
         seg.sentence_ids.forEach(function (id) {
           var key = lesson.no + ":" + id;
@@ -160,9 +198,14 @@
     fin.addEventListener("click", function () {
       var cur = loadProgress();
       cur.done[String(no)] = !cur.done[String(no)];
-      saveProgress(cur);
+      var ok = saveProgress(cur);
       fin.textContent = cur.done[String(no)] ? "這課已完成（再按一次取消）" : "完成本課";
-      showStatus(cur.done[String(no)] ? "做得好！記得回管家的今日任務按 Close。" : "");
+      if (cur.done[String(no)]) {
+        showStatus(ok ? "做得好！記得回管家的今日任務按 Close。"
+                      : "這課上完了！記得回管家的今日任務按 Close。");
+      } else {
+        showStatus("");
+      }
     });
     main.appendChild(fin);
 

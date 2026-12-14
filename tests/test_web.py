@@ -82,7 +82,9 @@ class SpeechTest(unittest.TestCase):
         cls.app = read(os.path.join(ROOT, "js", "app.js"))
 
     def test_waits_voiceschanged_and_prefers_en_us(self):
-        self.assertIn("voiceschanged", self.speech)
+        # 必須真的用 addEventListener 註冊 voiceschanged（不只是字串出現在註解裡）
+        self.assertRegex(self.speech, r"""\.addEventListener\(\s*["']voiceschanged["']\s*,\s*pickVoice\s*\)""")
+        self.assertRegex(self.speech, r"\.onvoiceschanged\s*=\s*pickVoice")  # 舊版後備
         self.assertIn('"en-us"', self.speech)
         self.assertIn('u.lang = "en-US"', self.speech)
         self.assertIn('indexOf("en") === 0', self.speech)
@@ -125,6 +127,64 @@ class SpeechTest(unittest.TestCase):
         for w in ("XMLHttpRequest", "sendBeacon", "WebSocket", "method:", "POST", "document.cookie", "indexedDB"):
             self.assertNotIn(w, all_js, w)
         self.assertEqual(re.findall(r"fetch\(([^)]*)\)", all_js), ['"data/lessons.json"'])
+
+
+class MobileUiTest(unittest.TestCase):
+    """AC3：狀態列固定底部、無法儲存提示保留、localStorage 防呆；AC2 F5：複習遮罩。"""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.css = read(os.path.join(ROOT, "css", "style.css"))
+        cls.app = read(os.path.join(ROOT, "js", "app.js"))
+
+    def rule(self, selector):
+        m = re.search(re.escape(selector) + r"\s*\{([^}]*)\}", self.css)
+        self.assertIsNotNone(m, selector)
+        return m.group(1)
+
+    def test_status_fixed_bottom(self):
+        r = self.rule(".status")
+        self.assertIn("position: fixed", r)
+        self.assertIn("bottom: 0", r)
+        self.assertIn("safe-area-inset-bottom", r)
+        self.assertIn("display: none", self.rule(".status:empty"))
+        # 頁面底部留白，最後的按鈕不被狀態列擋住
+        self.assertRegex(self.rule(".wrap"), r"padding: 12px 12px (\d{3})px")
+        for name in ("index.html", "lesson.html"):
+            self.assertIn('id="status" class="status" role="status"', read(os.path.join(ROOT, name)))
+
+    def test_save_warning_sticky(self):
+        self.assertIn("saveFailed = true", self.app)
+        m = re.search(r"function showStatus\(msg\) \{(.*?)\n  \}", self.app, re.S)
+        self.assertIn("if (saveFailed) { parts.push(SAVE_WARN); }", m.group(1))
+        self.assertIn('ok ? "做得好', self.app)
+
+    def test_storage_guard(self):
+        self.assertIn("function normalizeProgress(p)", self.app)
+        self.assertIn("isPlainObject(p.done)", self.app)
+        self.assertIn("isPlainObject(p.shadow)", self.app)
+        load = self.app[self.app.index("function loadProgress()"):self.app.index("function saveProgress(")]
+        self.assertEqual(load.count("try {"), 2, "取值與 JSON 解析都要包 try")
+
+    def test_review_masked(self):
+        self.assertIn("itemRow(items[id], true)", self.app)
+        self.assertIn('"顯示英文"', self.app)
+        r = self.rule(".en.masked")
+        self.assertIn("color: transparent", r)
+
+
+class ReadmeTest(unittest.TestCase):
+    """AC4：學習者使用說明，不含個資（個資另由 test_privacy 掃描）。"""
+
+    def test_learner_guide(self):
+        t = read(os.path.join(ROOT, "README.md"))
+        self.assertIn("學習者使用說明", t)
+        self.assertIn("入口網址", t)
+        self.assertIn(".github.io/english-butler-course/", t)
+        self.assertIn("靜音開關", t)
+        self.assertIn("加入主畫面", t)
+        self.assertIn("Close", t)
+        self.assertIn("Issue", t)
 
 
 class SelfAuthoredTest(unittest.TestCase):
