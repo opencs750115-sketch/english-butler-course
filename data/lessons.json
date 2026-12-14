@@ -1,0 +1,3254 @@
+{
+ "schema_version": 1,
+ "title_zh": "零基礎旅遊英文 24 課",
+ "minutes_per_lesson": 15,
+ "scenarios": {
+  "travel": "旅遊必備",
+  "emergency": "突發狀況",
+  "social": "閒聊交朋友"
+ },
+ "sources": {
+  "L1": {
+   "name": "Krashen (1982) 輸入假說（二手）",
+   "note": "理論，學界有爭議；本課程只用它當設計參考：先聽懂再開口。"
+  },
+  "L2": {
+   "name": "National Reading Panel (2000) 系統性 phonics",
+   "note": "證據來自英語母語兒童，用在成人外語學習者屬推論。"
+  },
+  "L3": {
+   "name": "Cepeda 等 (2006) 分散練習整合分析",
+   "note": "第 1、3、7、14、30 天複習是本課程的設計選擇，不是研究指定的數字。"
+  },
+  "L4": {
+   "name": "Nation (2006) 字彙量與覆蓋率",
+   "note": "只作選字原則：先學最常用的字；未整份複製任何字表。"
+  },
+  "L5": {
+   "name": "Hamada 跟讀（shadowing）研究綜述",
+   "note": "日本 EFL 課堂研究，二手轉述；綜述出版年份待確認。"
+  }
+ },
+ "self_authored": "課文、單字釋義與例句全部由本專案自行編寫，未複製任何教材、字表、歌詞或字幕。",
+ "lessons": [
+  {
+   "no": 1,
+   "id": "W1D1",
+   "week": 1,
+   "day": 1,
+   "scenario": "social",
+   "title_zh": "打招呼與請謝",
+   "minutes": 15,
+   "words": [
+    {
+     "id": "w001",
+     "en": "hello",
+     "zh": "你好"
+    },
+    {
+     "id": "w002",
+     "en": "please",
+     "zh": "請"
+    },
+    {
+     "id": "w003",
+     "en": "thank you",
+     "zh": "謝謝"
+    },
+    {
+     "id": "w004",
+     "en": "sorry",
+     "zh": "對不起"
+    },
+    {
+     "id": "w005",
+     "en": "yes",
+     "zh": "是"
+    },
+    {
+     "id": "w006",
+     "en": "no",
+     "zh": "不"
+    }
+   ],
+   "sentences": [
+    {
+     "id": "s001",
+     "en": "Hi, how are you?",
+     "zh": "嗨，你好嗎？"
+    },
+    {
+     "id": "s002",
+     "en": "I'm good, thank you.",
+     "zh": "我很好，謝謝。"
+    },
+    {
+     "id": "s003",
+     "en": "Excuse me, please.",
+     "zh": "不好意思，麻煩一下。"
+    },
+    {
+     "id": "s004",
+     "en": "Sorry, my mistake.",
+     "zh": "抱歉，是我弄錯了。"
+    }
+   ],
+   "segments": [
+    {
+     "type": "listen",
+     "L": "L1",
+     "note": "理論，學界有爭議；本課程只用它當設計參考：先聽懂再開口。",
+     "minutes": 5,
+     "scene_zh": "在旅館櫃檯、電梯、街上遇到人，先說聲嗨和謝謝。",
+     "how_zh": "先讀情境，每句按播放聽 3 次，看中文確認意思；這一段不用開口。",
+     "sentence_ids": [
+      "s001",
+      "s002",
+      "s003",
+      "s004"
+     ],
+     "word_ids": [
+      "w001",
+      "w002",
+      "w003",
+      "w004",
+      "w005",
+      "w006"
+     ]
+    },
+    {
+     "type": "phonics",
+     "L": "L2",
+     "note": "證據來自英語母語兒童，用在成人外語學習者屬推論。",
+     "minutes": 3,
+     "pattern": "short a /æ/",
+     "hint_zh": "嘴巴張大，介於「欸」和「啊」之間",
+     "examples": [
+      "cat",
+      "bag",
+      "map",
+      "hat"
+     ],
+     "how_zh": "看字母組合，聽例字，再自己小聲唸一遍。"
+    },
+    {
+     "type": "review",
+     "L": "L3",
+     "minutes": 4,
+     "from_lessons": [
+      1
+     ],
+     "item_ids": [
+      "w001",
+      "w002",
+      "w003",
+      "w004",
+      "w005",
+      "w006"
+     ],
+     "how_zh": "第 1 課還沒有舊課：蓋住中文，看英文單字說出意思，再看英文句子回想情境。"
+    },
+    {
+     "type": "shadow",
+     "L": "L5",
+     "minutes": 3,
+     "sentence_ids": [
+      "s002",
+      "s004"
+     ],
+     "how_zh": "每句做三步：聽一次 → 跟著一起唸 → 再聽一次對照，做完自己打勾。"
+    }
+   ]
+  },
+  {
+   "no": 2,
+   "id": "W1D2",
+   "week": 1,
+   "day": 2,
+   "scenario": "travel",
+   "title_zh": "數字與價錢",
+   "minutes": 15,
+   "words": [
+    {
+     "id": "w007",
+     "en": "one",
+     "zh": "一"
+    },
+    {
+     "id": "w008",
+     "en": "two",
+     "zh": "二"
+    },
+    {
+     "id": "w009",
+     "en": "ten",
+     "zh": "十"
+    },
+    {
+     "id": "w010",
+     "en": "how much",
+     "zh": "多少錢"
+    },
+    {
+     "id": "w011",
+     "en": "dollar",
+     "zh": "元（美金）"
+    },
+    {
+     "id": "w012",
+     "en": "cash",
+     "zh": "現金"
+    }
+   ],
+   "sentences": [
+    {
+     "id": "s005",
+     "en": "How much is this?",
+     "zh": "這個多少錢？"
+    },
+    {
+     "id": "s006",
+     "en": "It's ten dollars.",
+     "zh": "十塊美金。"
+    },
+    {
+     "id": "s007",
+     "en": "Can I pay by card?",
+     "zh": "可以刷卡嗎？"
+    },
+    {
+     "id": "s008",
+     "en": "Two of these, please.",
+     "zh": "這個請給我兩個。"
+    }
+   ],
+   "segments": [
+    {
+     "type": "listen",
+     "L": "L1",
+     "note": "理論，學界有爭議；本課程只用它當設計參考：先聽懂再開口。",
+     "minutes": 5,
+     "scene_zh": "在小店拿起東西問價錢、決定付款方式。",
+     "how_zh": "先讀情境，每句按播放聽 3 次，看中文確認意思；這一段不用開口。",
+     "sentence_ids": [
+      "s005",
+      "s006",
+      "s007",
+      "s008"
+     ],
+     "word_ids": [
+      "w007",
+      "w008",
+      "w009",
+      "w010",
+      "w011",
+      "w012"
+     ]
+    },
+    {
+     "type": "phonics",
+     "L": "L2",
+     "note": "證據來自英語母語兒童，用在成人外語學習者屬推論。",
+     "minutes": 3,
+     "pattern": "short e /ɛ/",
+     "hint_zh": "嘴巴半開，像「欸」但短",
+     "examples": [
+      "bed",
+      "pen",
+      "ten",
+      "red"
+     ],
+     "how_zh": "看字母組合，聽例字，再自己小聲唸一遍。"
+    },
+    {
+     "type": "review",
+     "L": "L3",
+     "minutes": 4,
+     "from_lessons": [
+      1
+     ],
+     "item_ids": [
+      "s001",
+      "w001",
+      "w002"
+     ],
+     "how_zh": "這幾句和單字來自前面的課：先看中文，試著說出英文，再按播放對答案。"
+    },
+    {
+     "type": "shadow",
+     "L": "L5",
+     "minutes": 3,
+     "sentence_ids": [
+      "s006",
+      "s008"
+     ],
+     "how_zh": "每句做三步：聽一次 → 跟著一起唸 → 再聽一次對照，做完自己打勾。"
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "id": "W1D3",
+   "week": 1,
+   "day": 3,
+   "scenario": "travel",
+   "title_zh": "機場報到",
+   "minutes": 15,
+   "words": [
+    {
+     "id": "w013",
+     "en": "passport",
+     "zh": "護照"
+    },
+    {
+     "id": "w014",
+     "en": "ticket",
+     "zh": "機票"
+    },
+    {
+     "id": "w015",
+     "en": "bag",
+     "zh": "行李；包包"
+    },
+    {
+     "id": "w016",
+     "en": "gate",
+     "zh": "登機門"
+    },
+    {
+     "id": "w017",
+     "en": "seat",
+     "zh": "座位"
+    },
+    {
+     "id": "w018",
+     "en": "window",
+     "zh": "窗戶"
+    }
+   ],
+   "sentences": [
+    {
+     "id": "s009",
+     "en": "Here is my passport.",
+     "zh": "這是我的護照。"
+    },
+    {
+     "id": "s010",
+     "en": "I have one bag.",
+     "zh": "我有一件行李。"
+    },
+    {
+     "id": "s011",
+     "en": "Can I have a window seat?",
+     "zh": "可以給我靠窗的座位嗎？"
+    },
+    {
+     "id": "s012",
+     "en": "Which gate is it?",
+     "zh": "是哪個登機門？"
+    }
+   ],
+   "segments": [
+    {
+     "type": "listen",
+     "L": "L1",
+     "note": "理論，學界有爭議；本課程只用它當設計參考：先聽懂再開口。",
+     "minutes": 5,
+     "scene_zh": "在航空公司櫃檯交護照、託運行李、選座位。",
+     "how_zh": "先讀情境，每句按播放聽 3 次，看中文確認意思；這一段不用開口。",
+     "sentence_ids": [
+      "s009",
+      "s010",
+      "s011",
+      "s012"
+     ],
+     "word_ids": [
+      "w013",
+      "w014",
+      "w015",
+      "w016",
+      "w017",
+      "w018"
+     ]
+    },
+    {
+     "type": "phonics",
+     "L": "L2",
+     "note": "證據來自英語母語兒童，用在成人外語學習者屬推論。",
+     "minutes": 3,
+     "pattern": "short i /ɪ/",
+     "hint_zh": "短而放鬆，不要拉成「衣」",
+     "examples": [
+      "sit",
+      "big",
+      "six",
+      "pin"
+     ],
+     "how_zh": "看字母組合，聽例字，再自己小聲唸一遍。"
+    },
+    {
+     "type": "review",
+     "L": "L3",
+     "minutes": 4,
+     "from_lessons": [
+      2
+     ],
+     "item_ids": [
+      "s005",
+      "w007",
+      "w008"
+     ],
+     "how_zh": "這幾句和單字來自前面的課：先看中文，試著說出英文，再按播放對答案。"
+    },
+    {
+     "type": "shadow",
+     "L": "L5",
+     "minutes": 3,
+     "sentence_ids": [
+      "s010",
+      "s012"
+     ],
+     "how_zh": "每句做三步：聽一次 → 跟著一起唸 → 再聽一次對照，做完自己打勾。"
+    }
+   ]
+  },
+  {
+   "no": 4,
+   "id": "W1D4",
+   "week": 1,
+   "day": 4,
+   "scenario": "social",
+   "title_zh": "自我介紹",
+   "minutes": 15,
+   "words": [
+    {
+     "id": "w019",
+     "en": "name",
+     "zh": "名字"
+    },
+    {
+     "id": "w020",
+     "en": "from",
+     "zh": "來自"
+    },
+    {
+     "id": "w021",
+     "en": "Taiwan",
+     "zh": "台灣"
+    },
+    {
+     "id": "w022",
+     "en": "work",
+     "zh": "工作"
+    },
+    {
+     "id": "w023",
+     "en": "trip",
+     "zh": "旅行"
+    },
+    {
+     "id": "w024",
+     "en": "first",
+     "zh": "第一"
+    }
+   ],
+   "sentences": [
+    {
+     "id": "s013",
+     "en": "My name is Amy.",
+     "zh": "我叫 Amy。"
+    },
+    {
+     "id": "s014",
+     "en": "I'm from Taiwan.",
+     "zh": "我來自台灣。"
+    },
+    {
+     "id": "s015",
+     "en": "This is my first trip here.",
+     "zh": "這是我第一次來這裡旅行。"
+    },
+    {
+     "id": "s016",
+     "en": "Nice to meet you.",
+     "zh": "很高興認識你。"
+    }
+   ],
+   "segments": [
+    {
+     "type": "listen",
+     "L": "L1",
+     "note": "理論，學界有爭議；本課程只用它當設計參考：先聽懂再開口。",
+     "minutes": 5,
+     "scene_zh": "在青年旅館或導覽團裡，跟旁邊的人簡單介紹自己。",
+     "how_zh": "先讀情境，每句按播放聽 3 次，看中文確認意思；這一段不用開口。",
+     "sentence_ids": [
+      "s013",
+      "s014",
+      "s015",
+      "s016"
+     ],
+     "word_ids": [
+      "w019",
+      "w020",
+      "w021",
+      "w022",
+      "w023",
+      "w024"
+     ]
+    },
+    {
+     "type": "phonics",
+     "L": "L2",
+     "note": "證據來自英語母語兒童，用在成人外語學習者屬推論。",
+     "minutes": 3,
+     "pattern": "short o /ɑ/",
+     "hint_zh": "嘴巴張大成圓，像「啊」",
+     "examples": [
+      "hot",
+      "top",
+      "dog",
+      "stop"
+     ],
+     "how_zh": "看字母組合，聽例字，再自己小聲唸一遍。"
+    },
+    {
+     "type": "review",
+     "L": "L3",
+     "minutes": 4,
+     "from_lessons": [
+      3,
+      1
+     ],
+     "item_ids": [
+      "s009",
+      "w013",
+      "w014",
+      "s001",
+      "w001",
+      "w002"
+     ],
+     "how_zh": "這幾句和單字來自前面的課：先看中文，試著說出英文，再按播放對答案。"
+    },
+    {
+     "type": "shadow",
+     "L": "L5",
+     "minutes": 3,
+     "sentence_ids": [
+      "s014",
+      "s016"
+     ],
+     "how_zh": "每句做三步：聽一次 → 跟著一起唸 → 再聽一次對照，做完自己打勾。"
+    }
+   ]
+  },
+  {
+   "no": 5,
+   "id": "W1D5",
+   "week": 1,
+   "day": 5,
+   "scenario": "travel",
+   "title_zh": "點餐",
+   "minutes": 15,
+   "words": [
+    {
+     "id": "w025",
+     "en": "menu",
+     "zh": "菜單"
+    },
+    {
+     "id": "w026",
+     "en": "water",
+     "zh": "水"
+    },
+    {
+     "id": "w027",
+     "en": "chicken",
+     "zh": "雞肉"
+    },
+    {
+     "id": "w028",
+     "en": "rice",
+     "zh": "飯"
+    },
+    {
+     "id": "w029",
+     "en": "check",
+     "zh": "帳單"
+    },
+    {
+     "id": "w030",
+     "en": "this one",
+     "zh": "這個"
+    }
+   ],
+   "sentences": [
+    {
+     "id": "s017",
+     "en": "Can I see the menu?",
+     "zh": "可以看一下菜單嗎？"
+    },
+    {
+     "id": "s018",
+     "en": "I'd like this one, please.",
+     "zh": "我要這個，謝謝。"
+    },
+    {
+     "id": "s019",
+     "en": "Some water, please.",
+     "zh": "請給我一些水。"
+    },
+    {
+     "id": "s020",
+     "en": "Can I have the check?",
+     "zh": "可以結帳嗎？"
+    }
+   ],
+   "segments": [
+    {
+     "type": "listen",
+     "L": "L1",
+     "note": "理論，學界有爭議；本課程只用它當設計參考：先聽懂再開口。",
+     "minutes": 5,
+     "scene_zh": "在餐廳坐下、看菜單、點菜、最後結帳。",
+     "how_zh": "先讀情境，每句按播放聽 3 次，看中文確認意思；這一段不用開口。",
+     "sentence_ids": [
+      "s017",
+      "s018",
+      "s019",
+      "s020"
+     ],
+     "word_ids": [
+      "w025",
+      "w026",
+      "w027",
+      "w028",
+      "w029",
+      "w030"
+     ]
+    },
+    {
+     "type": "phonics",
+     "L": "L2",
+     "note": "證據來自英語母語兒童，用在成人外語學習者屬推論。",
+     "minutes": 3,
+     "pattern": "short u /ʌ/",
+     "hint_zh": "短促的「餓」",
+     "examples": [
+      "cup",
+      "bus",
+      "sun",
+      "run"
+     ],
+     "how_zh": "看字母組合，聽例字，再自己小聲唸一遍。"
+    },
+    {
+     "type": "review",
+     "L": "L3",
+     "minutes": 4,
+     "from_lessons": [
+      4,
+      2
+     ],
+     "item_ids": [
+      "s013",
+      "w019",
+      "w020",
+      "s005",
+      "w007",
+      "w008"
+     ],
+     "how_zh": "這幾句和單字來自前面的課：先看中文，試著說出英文，再按播放對答案。"
+    },
+    {
+     "type": "shadow",
+     "L": "L5",
+     "minutes": 3,
+     "sentence_ids": [
+      "s018",
+      "s020"
+     ],
+     "how_zh": "每句做三步：聽一次 → 跟著一起唸 → 再聽一次對照，做完自己打勾。"
+    }
+   ]
+  },
+  {
+   "no": 6,
+   "id": "W1D6",
+   "week": 1,
+   "day": 6,
+   "scenario": "emergency",
+   "title_zh": "聽不懂請重說",
+   "minutes": 15,
+   "words": [
+    {
+     "id": "w031",
+     "en": "again",
+     "zh": "再一次"
+    },
+    {
+     "id": "w032",
+     "en": "slowly",
+     "zh": "慢慢地"
+    },
+    {
+     "id": "w033",
+     "en": "understand",
+     "zh": "懂"
+    },
+    {
+     "id": "w034",
+     "en": "repeat",
+     "zh": "重複"
+    },
+    {
+     "id": "w035",
+     "en": "write",
+     "zh": "寫"
+    },
+    {
+     "id": "w036",
+     "en": "English",
+     "zh": "英文"
+    }
+   ],
+   "sentences": [
+    {
+     "id": "s021",
+     "en": "Sorry, I don't understand.",
+     "zh": "抱歉，我聽不懂。"
+    },
+    {
+     "id": "s022",
+     "en": "Can you say that again?",
+     "zh": "可以再說一次嗎？"
+    },
+    {
+     "id": "s023",
+     "en": "Please speak slowly.",
+     "zh": "請說慢一點。"
+    },
+    {
+     "id": "s024",
+     "en": "Can you write it down?",
+     "zh": "可以寫下來嗎？"
+    }
+   ],
+   "segments": [
+    {
+     "type": "listen",
+     "L": "L1",
+     "note": "理論，學界有爭議；本課程只用它當設計參考：先聽懂再開口。",
+     "minutes": 5,
+     "scene_zh": "對方說太快聽不懂時，請他再說一次、說慢一點或寫下來。",
+     "how_zh": "先讀情境，每句按播放聽 3 次，看中文確認意思；這一段不用開口。",
+     "sentence_ids": [
+      "s021",
+      "s022",
+      "s023",
+      "s024"
+     ],
+     "word_ids": [
+      "w031",
+      "w032",
+      "w033",
+      "w034",
+      "w035",
+      "w036"
+     ]
+    },
+    {
+     "type": "phonics",
+     "L": "L2",
+     "note": "證據來自英語母語兒童，用在成人外語學習者屬推論。",
+     "minutes": 3,
+     "pattern": "短母音總複習 a e i o u",
+     "hint_zh": "比較五個短母音的嘴型差別",
+     "examples": [
+      "bag",
+      "beg",
+      "big",
+      "bug"
+     ],
+     "how_zh": "看字母組合，聽例字，再自己小聲唸一遍。"
+    },
+    {
+     "type": "review",
+     "L": "L3",
+     "minutes": 4,
+     "from_lessons": [
+      5,
+      3
+     ],
+     "item_ids": [
+      "s017",
+      "w025",
+      "w026",
+      "s009",
+      "w013",
+      "w014"
+     ],
+     "how_zh": "這幾句和單字來自前面的課：先看中文，試著說出英文，再按播放對答案。"
+    },
+    {
+     "type": "shadow",
+     "L": "L5",
+     "minutes": 3,
+     "sentence_ids": [
+      "s022",
+      "s024"
+     ],
+     "how_zh": "每句做三步：聽一次 → 跟著一起唸 → 再聽一次對照，做完自己打勾。"
+    }
+   ]
+  },
+  {
+   "no": 7,
+   "id": "W2D1",
+   "week": 2,
+   "day": 1,
+   "scenario": "travel",
+   "title_zh": "問路",
+   "minutes": 15,
+   "words": [
+    {
+     "id": "w037",
+     "en": "where",
+     "zh": "哪裡"
+    },
+    {
+     "id": "w038",
+     "en": "station",
+     "zh": "車站"
+    },
+    {
+     "id": "w039",
+     "en": "left",
+     "zh": "左邊"
+    },
+    {
+     "id": "w040",
+     "en": "right",
+     "zh": "右邊"
+    },
+    {
+     "id": "w041",
+     "en": "straight",
+     "zh": "直直地"
+    },
+    {
+     "id": "w042",
+     "en": "near",
+     "zh": "附近"
+    }
+   ],
+   "sentences": [
+    {
+     "id": "s025",
+     "en": "Where is the station?",
+     "zh": "車站在哪裡？"
+    },
+    {
+     "id": "s026",
+     "en": "Go straight and turn left.",
+     "zh": "直走然後左轉。"
+    },
+    {
+     "id": "s027",
+     "en": "Is it near here?",
+     "zh": "在這附近嗎？"
+    },
+    {
+     "id": "s028",
+     "en": "Can you show me on the map?",
+     "zh": "可以在地圖上指給我看嗎？"
+    }
+   ],
+   "segments": [
+    {
+     "type": "listen",
+     "L": "L1",
+     "note": "理論，學界有爭議；本課程只用它當設計參考：先聽懂再開口。",
+     "minutes": 5,
+     "scene_zh": "拿著地圖在街上問車站怎麼走。",
+     "how_zh": "先讀情境，每句按播放聽 3 次，看中文確認意思；這一段不用開口。",
+     "sentence_ids": [
+      "s025",
+      "s026",
+      "s027",
+      "s028"
+     ],
+     "word_ids": [
+      "w037",
+      "w038",
+      "w039",
+      "w040",
+      "w041",
+      "w042"
+     ]
+    },
+    {
+     "type": "phonics",
+     "L": "L2",
+     "note": "證據來自英語母語兒童，用在成人外語學習者屬推論。",
+     "minutes": 3,
+     "pattern": "sh /ʃ/",
+     "hint_zh": "嘴唇往前噘，像叫人安靜的「噓」",
+     "examples": [
+      "ship",
+      "shop",
+      "fish",
+      "wash"
+     ],
+     "how_zh": "看字母組合，聽例字，再自己小聲唸一遍。"
+    },
+    {
+     "type": "review",
+     "L": "L3",
+     "minutes": 4,
+     "from_lessons": [
+      6,
+      4
+     ],
+     "item_ids": [
+      "s021",
+      "w031",
+      "w032",
+      "s013",
+      "w019",
+      "w020"
+     ],
+     "how_zh": "這幾句和單字來自前面的課：先看中文，試著說出英文，再按播放對答案。"
+    },
+    {
+     "type": "shadow",
+     "L": "L5",
+     "minutes": 3,
+     "sentence_ids": [
+      "s026",
+      "s028"
+     ],
+     "how_zh": "每句做三步：聽一次 → 跟著一起唸 → 再聽一次對照，做完自己打勾。"
+    }
+   ]
+  },
+  {
+   "no": 8,
+   "id": "W2D2",
+   "week": 2,
+   "day": 2,
+   "scenario": "travel",
+   "title_zh": "飯店入住",
+   "minutes": 15,
+   "words": [
+    {
+     "id": "w043",
+     "en": "room",
+     "zh": "房間"
+    },
+    {
+     "id": "w044",
+     "en": "key",
+     "zh": "鑰匙"
+    },
+    {
+     "id": "w045",
+     "en": "night",
+     "zh": "晚"
+    },
+    {
+     "id": "w046",
+     "en": "breakfast",
+     "zh": "早餐"
+    },
+    {
+     "id": "w047",
+     "en": "reservation",
+     "zh": "預約"
+    },
+    {
+     "id": "w048",
+     "en": "floor",
+     "zh": "樓層"
+    }
+   ],
+   "sentences": [
+    {
+     "id": "s029",
+     "en": "I have a reservation.",
+     "zh": "我有訂房。"
+    },
+    {
+     "id": "s030",
+     "en": "It's for two nights.",
+     "zh": "住兩晚。"
+    },
+    {
+     "id": "s031",
+     "en": "What time is breakfast?",
+     "zh": "早餐幾點？"
+    },
+    {
+     "id": "s032",
+     "en": "Which floor is my room?",
+     "zh": "我的房間在幾樓？"
+    }
+   ],
+   "segments": [
+    {
+     "type": "listen",
+     "L": "L1",
+     "note": "理論，學界有爭議；本課程只用它當設計參考：先聽懂再開口。",
+     "minutes": 5,
+     "scene_zh": "到飯店櫃檯報到、確認住幾晚和早餐時間。",
+     "how_zh": "先讀情境，每句按播放聽 3 次，看中文確認意思；這一段不用開口。",
+     "sentence_ids": [
+      "s029",
+      "s030",
+      "s031",
+      "s032"
+     ],
+     "word_ids": [
+      "w043",
+      "w044",
+      "w045",
+      "w046",
+      "w047",
+      "w048"
+     ]
+    },
+    {
+     "type": "phonics",
+     "L": "L2",
+     "note": "證據來自英語母語兒童，用在成人外語學習者屬推論。",
+     "minutes": 3,
+     "pattern": "ch /tʃ/",
+     "hint_zh": "像「七」但嘴唇噘起",
+     "examples": [
+      "chin",
+      "chip",
+      "much",
+      "lunch"
+     ],
+     "how_zh": "看字母組合，聽例字，再自己小聲唸一遍。"
+    },
+    {
+     "type": "review",
+     "L": "L3",
+     "minutes": 4,
+     "from_lessons": [
+      7,
+      5,
+      1
+     ],
+     "item_ids": [
+      "s025",
+      "w037",
+      "w038",
+      "s017",
+      "w025",
+      "w026",
+      "s001",
+      "w001",
+      "w002"
+     ],
+     "how_zh": "這幾句和單字來自前面的課：先看中文，試著說出英文，再按播放對答案。"
+    },
+    {
+     "type": "shadow",
+     "L": "L5",
+     "minutes": 3,
+     "sentence_ids": [
+      "s030",
+      "s032"
+     ],
+     "how_zh": "每句做三步：聽一次 → 跟著一起唸 → 再聽一次對照，做完自己打勾。"
+    }
+   ]
+  },
+  {
+   "no": 9,
+   "id": "W2D3",
+   "week": 2,
+   "day": 3,
+   "scenario": "travel",
+   "title_zh": "搭車買票",
+   "minutes": 15,
+   "words": [
+    {
+     "id": "w049",
+     "en": "train",
+     "zh": "火車"
+    },
+    {
+     "id": "w050",
+     "en": "bus",
+     "zh": "公車"
+    },
+    {
+     "id": "w051",
+     "en": "stop",
+     "zh": "站牌"
+    },
+    {
+     "id": "w052",
+     "en": "airport",
+     "zh": "機場"
+    },
+    {
+     "id": "w053",
+     "en": "next",
+     "zh": "下一個"
+    },
+    {
+     "id": "w054",
+     "en": "get off",
+     "zh": "下車"
+    }
+   ],
+   "sentences": [
+    {
+     "id": "s033",
+     "en": "One ticket to the airport, please.",
+     "zh": "一張到機場的票，謝謝。"
+    },
+    {
+     "id": "s034",
+     "en": "Does this bus go downtown?",
+     "zh": "這班公車有到市中心嗎？"
+    },
+    {
+     "id": "s035",
+     "en": "When is the next train?",
+     "zh": "下一班火車是什麼時候？"
+    },
+    {
+     "id": "s036",
+     "en": "Where do I get off?",
+     "zh": "我要在哪裡下車？"
+    }
+   ],
+   "segments": [
+    {
+     "type": "listen",
+     "L": "L1",
+     "note": "理論，學界有爭議；本課程只用它當設計參考：先聽懂再開口。",
+     "minutes": 5,
+     "scene_zh": "在車站買票、確認公車方向和下車地點。",
+     "how_zh": "先讀情境，每句按播放聽 3 次，看中文確認意思；這一段不用開口。",
+     "sentence_ids": [
+      "s033",
+      "s034",
+      "s035",
+      "s036"
+     ],
+     "word_ids": [
+      "w049",
+      "w050",
+      "w051",
+      "w052",
+      "w053",
+      "w054"
+     ]
+    },
+    {
+     "type": "phonics",
+     "L": "L2",
+     "note": "證據來自英語母語兒童，用在成人外語學習者屬推論。",
+     "minutes": 3,
+     "pattern": "th /ð/ /θ/",
+     "hint_zh": "舌尖輕放上下牙齒之間送氣",
+     "examples": [
+      "this",
+      "that",
+      "thin",
+      "bath"
+     ],
+     "how_zh": "看字母組合，聽例字，再自己小聲唸一遍。"
+    },
+    {
+     "type": "review",
+     "L": "L3",
+     "minutes": 4,
+     "from_lessons": [
+      8,
+      6,
+      2
+     ],
+     "item_ids": [
+      "s029",
+      "w043",
+      "w044",
+      "s021",
+      "w031",
+      "w032",
+      "s005",
+      "w007",
+      "w008"
+     ],
+     "how_zh": "這幾句和單字來自前面的課：先看中文，試著說出英文，再按播放對答案。"
+    },
+    {
+     "type": "shadow",
+     "L": "L5",
+     "minutes": 3,
+     "sentence_ids": [
+      "s034",
+      "s036"
+     ],
+     "how_zh": "每句做三步：聽一次 → 跟著一起唸 → 再聽一次對照，做完自己打勾。"
+    }
+   ]
+  },
+  {
+   "no": 10,
+   "id": "W2D4",
+   "week": 2,
+   "day": 4,
+   "scenario": "social",
+   "title_zh": "聊天氣與來處",
+   "minutes": 15,
+   "words": [
+    {
+     "id": "w055",
+     "en": "weather",
+     "zh": "天氣"
+    },
+    {
+     "id": "w056",
+     "en": "hot",
+     "zh": "熱"
+    },
+    {
+     "id": "w057",
+     "en": "cold",
+     "zh": "冷"
+    },
+    {
+     "id": "w058",
+     "en": "rain",
+     "zh": "雨"
+    },
+    {
+     "id": "w059",
+     "en": "nice",
+     "zh": "好的"
+    },
+    {
+     "id": "w060",
+     "en": "today",
+     "zh": "今天"
+    }
+   ],
+   "sentences": [
+    {
+     "id": "s037",
+     "en": "Nice weather today!",
+     "zh": "今天天氣真好！"
+    },
+    {
+     "id": "s038",
+     "en": "It's so hot here.",
+     "zh": "這裡好熱。"
+    },
+    {
+     "id": "s039",
+     "en": "Where are you from?",
+     "zh": "你從哪裡來？"
+    },
+    {
+     "id": "s040",
+     "en": "Is it cold in your city?",
+     "zh": "你住的城市冷嗎？"
+    }
+   ],
+   "segments": [
+    {
+     "type": "listen",
+     "L": "L1",
+     "note": "理論，學界有爭議；本課程只用它當設計參考：先聽懂再開口。",
+     "minutes": 5,
+     "scene_zh": "排隊或等車時，跟旁邊的人聊天氣、問對方從哪裡來。",
+     "how_zh": "先讀情境，每句按播放聽 3 次，看中文確認意思；這一段不用開口。",
+     "sentence_ids": [
+      "s037",
+      "s038",
+      "s039",
+      "s040"
+     ],
+     "word_ids": [
+      "w055",
+      "w056",
+      "w057",
+      "w058",
+      "w059",
+      "w060"
+     ]
+    },
+    {
+     "type": "phonics",
+     "L": "L2",
+     "note": "證據來自英語母語兒童，用在成人外語學習者屬推論。",
+     "minutes": 3,
+     "pattern": "wh /w/",
+     "hint_zh": "嘴唇圓起來吹氣，像「乎」",
+     "examples": [
+      "when",
+      "which",
+      "whip",
+      "what"
+     ],
+     "how_zh": "看字母組合，聽例字，再自己小聲唸一遍。"
+    },
+    {
+     "type": "review",
+     "L": "L3",
+     "minutes": 4,
+     "from_lessons": [
+      9,
+      7,
+      3
+     ],
+     "item_ids": [
+      "s033",
+      "w049",
+      "w050",
+      "s025",
+      "w037",
+      "w038",
+      "s009",
+      "w013",
+      "w014"
+     ],
+     "how_zh": "這幾句和單字來自前面的課：先看中文，試著說出英文，再按播放對答案。"
+    },
+    {
+     "type": "shadow",
+     "L": "L5",
+     "minutes": 3,
+     "sentence_ids": [
+      "s038",
+      "s040"
+     ],
+     "how_zh": "每句做三步：聽一次 → 跟著一起唸 → 再聽一次對照，做完自己打勾。"
+    }
+   ]
+  },
+  {
+   "no": 11,
+   "id": "W2D5",
+   "week": 2,
+   "day": 5,
+   "scenario": "emergency",
+   "title_zh": "東西遺失",
+   "minutes": 15,
+   "words": [
+    {
+     "id": "w061",
+     "en": "lost",
+     "zh": "遺失的"
+    },
+    {
+     "id": "w062",
+     "en": "phone",
+     "zh": "手機"
+    },
+    {
+     "id": "w063",
+     "en": "wallet",
+     "zh": "錢包"
+    },
+    {
+     "id": "w064",
+     "en": "find",
+     "zh": "找到"
+    },
+    {
+     "id": "w065",
+     "en": "left",
+     "zh": "留下（leave 的過去式）"
+    },
+    {
+     "id": "w066",
+     "en": "help",
+     "zh": "幫忙"
+    }
+   ],
+   "sentences": [
+    {
+     "id": "s041",
+     "en": "I lost my phone.",
+     "zh": "我的手機不見了。"
+    },
+    {
+     "id": "s042",
+     "en": "I left it on the bus.",
+     "zh": "我把它忘在公車上了。"
+    },
+    {
+     "id": "s043",
+     "en": "Can you help me?",
+     "zh": "可以幫我嗎？"
+    },
+    {
+     "id": "s044",
+     "en": "Is there a lost and found?",
+     "zh": "這裡有失物招領處嗎？"
+    }
+   ],
+   "segments": [
+    {
+     "type": "listen",
+     "L": "L1",
+     "note": "理論，學界有爭議；本課程只用它當設計參考：先聽懂再開口。",
+     "minutes": 5,
+     "scene_zh": "發現手機不見了，請人幫忙、找失物招領處。",
+     "how_zh": "先讀情境，每句按播放聽 3 次，看中文確認意思；這一段不用開口。",
+     "sentence_ids": [
+      "s041",
+      "s042",
+      "s043",
+      "s044"
+     ],
+     "word_ids": [
+      "w061",
+      "w062",
+      "w063",
+      "w064",
+      "w065",
+      "w066"
+     ]
+    },
+    {
+     "type": "phonics",
+     "L": "L2",
+     "note": "證據來自英語母語兒童，用在成人外語學習者屬推論。",
+     "minutes": 3,
+     "pattern": "ck /k/",
+     "hint_zh": "兩個字母只發一個 k 音",
+     "examples": [
+      "back",
+      "duck",
+      "sick",
+      "lock"
+     ],
+     "how_zh": "看字母組合，聽例字，再自己小聲唸一遍。"
+    },
+    {
+     "type": "review",
+     "L": "L3",
+     "minutes": 4,
+     "from_lessons": [
+      10,
+      8,
+      4
+     ],
+     "item_ids": [
+      "s037",
+      "w055",
+      "w056",
+      "s029",
+      "w043",
+      "w044",
+      "s013",
+      "w019",
+      "w020"
+     ],
+     "how_zh": "這幾句和單字來自前面的課：先看中文，試著說出英文，再按播放對答案。"
+    },
+    {
+     "type": "shadow",
+     "L": "L5",
+     "minutes": 3,
+     "sentence_ids": [
+      "s042",
+      "s044"
+     ],
+     "how_zh": "每句做三步：聽一次 → 跟著一起唸 → 再聽一次對照，做完自己打勾。"
+    }
+   ]
+  },
+  {
+   "no": 12,
+   "id": "W2D6",
+   "week": 2,
+   "day": 6,
+   "scenario": "emergency",
+   "title_zh": "身體不舒服",
+   "minutes": 15,
+   "words": [
+    {
+     "id": "w067",
+     "en": "sick",
+     "zh": "生病的"
+    },
+    {
+     "id": "w068",
+     "en": "head",
+     "zh": "頭"
+    },
+    {
+     "id": "w069",
+     "en": "stomach",
+     "zh": "肚子；胃"
+    },
+    {
+     "id": "w070",
+     "en": "medicine",
+     "zh": "藥"
+    },
+    {
+     "id": "w071",
+     "en": "doctor",
+     "zh": "醫生"
+    },
+    {
+     "id": "w072",
+     "en": "pharmacy",
+     "zh": "藥局"
+    }
+   ],
+   "sentences": [
+    {
+     "id": "s045",
+     "en": "I feel sick.",
+     "zh": "我覺得不舒服。"
+    },
+    {
+     "id": "s046",
+     "en": "My head hurts.",
+     "zh": "我頭痛。"
+    },
+    {
+     "id": "s047",
+     "en": "I need some medicine.",
+     "zh": "我需要一些藥。"
+    },
+    {
+     "id": "s048",
+     "en": "Where is the nearest pharmacy?",
+     "zh": "最近的藥局在哪裡？"
+    }
+   ],
+   "segments": [
+    {
+     "type": "listen",
+     "L": "L1",
+     "note": "理論，學界有爭議；本課程只用它當設計參考：先聽懂再開口。",
+     "minutes": 5,
+     "scene_zh": "旅途中頭痛、肚子痛，去藥局買藥。",
+     "how_zh": "先讀情境，每句按播放聽 3 次，看中文確認意思；這一段不用開口。",
+     "sentence_ids": [
+      "s045",
+      "s046",
+      "s047",
+      "s048"
+     ],
+     "word_ids": [
+      "w067",
+      "w068",
+      "w069",
+      "w070",
+      "w071",
+      "w072"
+     ]
+    },
+    {
+     "type": "phonics",
+     "L": "L2",
+     "note": "證據來自英語母語兒童，用在成人外語學習者屬推論。",
+     "minutes": 3,
+     "pattern": "ng /ŋ/",
+     "hint_zh": "鼻音，像「嗯」收在喉嚨後面",
+     "examples": [
+      "sing",
+      "ring",
+      "long",
+      "king"
+     ],
+     "how_zh": "看字母組合，聽例字，再自己小聲唸一遍。"
+    },
+    {
+     "type": "review",
+     "L": "L3",
+     "minutes": 4,
+     "from_lessons": [
+      11,
+      9,
+      5
+     ],
+     "item_ids": [
+      "s041",
+      "w061",
+      "w062",
+      "s033",
+      "w049",
+      "w050",
+      "s017",
+      "w025",
+      "w026"
+     ],
+     "how_zh": "這幾句和單字來自前面的課：先看中文，試著說出英文，再按播放對答案。"
+    },
+    {
+     "type": "shadow",
+     "L": "L5",
+     "minutes": 3,
+     "sentence_ids": [
+      "s046",
+      "s048"
+     ],
+     "how_zh": "每句做三步：聽一次 → 跟著一起唸 → 再聽一次對照，做完自己打勾。"
+    }
+   ]
+  },
+  {
+   "no": 13,
+   "id": "W3D1",
+   "week": 3,
+   "day": 1,
+   "scenario": "travel",
+   "title_zh": "購物試穿",
+   "minutes": 15,
+   "words": [
+    {
+     "id": "w073",
+     "en": "size",
+     "zh": "尺寸"
+    },
+    {
+     "id": "w074",
+     "en": "try on",
+     "zh": "試穿"
+    },
+    {
+     "id": "w075",
+     "en": "small",
+     "zh": "小的"
+    },
+    {
+     "id": "w076",
+     "en": "large",
+     "zh": "大的"
+    },
+    {
+     "id": "w077",
+     "en": "color",
+     "zh": "顏色"
+    },
+    {
+     "id": "w078",
+     "en": "black",
+     "zh": "黑色"
+    }
+   ],
+   "sentences": [
+    {
+     "id": "s049",
+     "en": "Can I try this on?",
+     "zh": "我可以試穿這件嗎？"
+    },
+    {
+     "id": "s050",
+     "en": "Do you have a smaller size?",
+     "zh": "有小一號的嗎？"
+    },
+    {
+     "id": "s051",
+     "en": "Do you have it in black?",
+     "zh": "這件有黑色的嗎？"
+    },
+    {
+     "id": "s052",
+     "en": "I'll take it.",
+     "zh": "我要買這件。"
+    }
+   ],
+   "segments": [
+    {
+     "type": "listen",
+     "L": "L1",
+     "note": "理論，學界有爭議；本課程只用它當設計參考：先聽懂再開口。",
+     "minutes": 5,
+     "scene_zh": "在服飾店試穿衣服、換尺寸和顏色。",
+     "how_zh": "先讀情境，每句按播放聽 3 次，看中文確認意思；這一段不用開口。",
+     "sentence_ids": [
+      "s049",
+      "s050",
+      "s051",
+      "s052"
+     ],
+     "word_ids": [
+      "w073",
+      "w074",
+      "w075",
+      "w076",
+      "w077",
+      "w078"
+     ]
+    },
+    {
+     "type": "phonics",
+     "L": "L2",
+     "note": "證據來自英語母語兒童，用在成人外語學習者屬推論。",
+     "minutes": 3,
+     "pattern": "a_e 長音 /eɪ/",
+     "hint_zh": "字尾的 e 不發音，讓 a 唸成字母名稱",
+     "examples": [
+      "cake",
+      "name",
+      "late",
+      "make"
+     ],
+     "how_zh": "看字母組合，聽例字，再自己小聲唸一遍。"
+    },
+    {
+     "type": "review",
+     "L": "L3",
+     "minutes": 4,
+     "from_lessons": [
+      12,
+      10,
+      6
+     ],
+     "item_ids": [
+      "s045",
+      "w067",
+      "w068",
+      "s037",
+      "w055",
+      "w056",
+      "s021",
+      "w031",
+      "w032"
+     ],
+     "how_zh": "這幾句和單字來自前面的課：先看中文，試著說出英文，再按播放對答案。"
+    },
+    {
+     "type": "shadow",
+     "L": "L5",
+     "minutes": 3,
+     "sentence_ids": [
+      "s050",
+      "s052"
+     ],
+     "how_zh": "每句做三步：聽一次 → 跟著一起唸 → 再聽一次對照，做完自己打勾。"
+    }
+   ]
+  },
+  {
+   "no": 14,
+   "id": "W3D2",
+   "week": 3,
+   "day": 2,
+   "scenario": "travel",
+   "title_zh": "咖啡店",
+   "minutes": 15,
+   "words": [
+    {
+     "id": "w079",
+     "en": "coffee",
+     "zh": "咖啡"
+    },
+    {
+     "id": "w080",
+     "en": "tea",
+     "zh": "茶"
+    },
+    {
+     "id": "w081",
+     "en": "iced",
+     "zh": "冰的"
+    },
+    {
+     "id": "w082",
+     "en": "milk",
+     "zh": "牛奶"
+    },
+    {
+     "id": "w083",
+     "en": "sugar",
+     "zh": "糖"
+    },
+    {
+     "id": "w084",
+     "en": "to go",
+     "zh": "外帶"
+    }
+   ],
+   "sentences": [
+    {
+     "id": "s053",
+     "en": "A small coffee, please.",
+     "zh": "請給我一杯小杯咖啡。"
+    },
+    {
+     "id": "s054",
+     "en": "Iced or hot?",
+     "zh": "要冰的還是熱的？"
+    },
+    {
+     "id": "s055",
+     "en": "No sugar, please.",
+     "zh": "請不要加糖。"
+    },
+    {
+     "id": "s056",
+     "en": "For here or to go?",
+     "zh": "內用還是外帶？"
+    }
+   ],
+   "segments": [
+    {
+     "type": "listen",
+     "L": "L1",
+     "note": "理論，學界有爭議；本課程只用它當設計參考：先聽懂再開口。",
+     "minutes": 5,
+     "scene_zh": "在咖啡店點飲料，回答冰熱、加不加糖、內用外帶。",
+     "how_zh": "先讀情境，每句按播放聽 3 次，看中文確認意思；這一段不用開口。",
+     "sentence_ids": [
+      "s053",
+      "s054",
+      "s055",
+      "s056"
+     ],
+     "word_ids": [
+      "w079",
+      "w080",
+      "w081",
+      "w082",
+      "w083",
+      "w084"
+     ]
+    },
+    {
+     "type": "phonics",
+     "L": "L2",
+     "note": "證據來自英語母語兒童，用在成人外語學習者屬推論。",
+     "minutes": 3,
+     "pattern": "i_e 長音 /aɪ/",
+     "hint_zh": "字尾 e 不發音，i 唸成「愛」",
+     "examples": [
+      "time",
+      "bike",
+      "five",
+      "ride"
+     ],
+     "how_zh": "看字母組合，聽例字，再自己小聲唸一遍。"
+    },
+    {
+     "type": "review",
+     "L": "L3",
+     "minutes": 4,
+     "from_lessons": [
+      13,
+      11,
+      7
+     ],
+     "item_ids": [
+      "s049",
+      "w073",
+      "w074",
+      "s041",
+      "w061",
+      "w062",
+      "s025",
+      "w037",
+      "w038"
+     ],
+     "how_zh": "這幾句和單字來自前面的課：先看中文，試著說出英文，再按播放對答案。"
+    },
+    {
+     "type": "shadow",
+     "L": "L5",
+     "minutes": 3,
+     "sentence_ids": [
+      "s054",
+      "s056"
+     ],
+     "how_zh": "每句做三步：聽一次 → 跟著一起唸 → 再聽一次對照，做完自己打勾。"
+    }
+   ]
+  },
+  {
+   "no": 15,
+   "id": "W3D3",
+   "week": 3,
+   "day": 3,
+   "scenario": "social",
+   "title_zh": "興趣嗜好",
+   "minutes": 15,
+   "words": [
+    {
+     "id": "w085",
+     "en": "like",
+     "zh": "喜歡"
+    },
+    {
+     "id": "w086",
+     "en": "music",
+     "zh": "音樂"
+    },
+    {
+     "id": "w087",
+     "en": "movie",
+     "zh": "電影"
+    },
+    {
+     "id": "w088",
+     "en": "food",
+     "zh": "食物"
+    },
+    {
+     "id": "w089",
+     "en": "love",
+     "zh": "很喜歡"
+    },
+    {
+     "id": "w090",
+     "en": "sports",
+     "zh": "運動"
+    }
+   ],
+   "sentences": [
+    {
+     "id": "s057",
+     "en": "What do you like to do?",
+     "zh": "你喜歡做什麼？"
+    },
+    {
+     "id": "s058",
+     "en": "I like music.",
+     "zh": "我喜歡音樂。"
+    },
+    {
+     "id": "s059",
+     "en": "I love trying new food.",
+     "zh": "我很愛嘗試新的食物。"
+    },
+    {
+     "id": "s060",
+     "en": "Do you like sports?",
+     "zh": "你喜歡運動嗎？"
+    }
+   ],
+   "segments": [
+    {
+     "type": "listen",
+     "L": "L1",
+     "note": "理論，學界有爭議；本課程只用它當設計參考：先聽懂再開口。",
+     "minutes": 5,
+     "scene_zh": "跟新朋友聊彼此喜歡做什麼。",
+     "how_zh": "先讀情境，每句按播放聽 3 次，看中文確認意思；這一段不用開口。",
+     "sentence_ids": [
+      "s057",
+      "s058",
+      "s059",
+      "s060"
+     ],
+     "word_ids": [
+      "w085",
+      "w086",
+      "w087",
+      "w088",
+      "w089",
+      "w090"
+     ]
+    },
+    {
+     "type": "phonics",
+     "L": "L2",
+     "note": "證據來自英語母語兒童，用在成人外語學習者屬推論。",
+     "minutes": 3,
+     "pattern": "o_e 長音 /oʊ/",
+     "hint_zh": "字尾 e 不發音，o 唸成「歐」",
+     "examples": [
+      "home",
+      "note",
+      "hope",
+      "nose"
+     ],
+     "how_zh": "看字母組合，聽例字，再自己小聲唸一遍。"
+    },
+    {
+     "type": "review",
+     "L": "L3",
+     "minutes": 4,
+     "from_lessons": [
+      14,
+      12,
+      8,
+      1
+     ],
+     "item_ids": [
+      "s053",
+      "w079",
+      "w080",
+      "s045",
+      "w067",
+      "w068",
+      "s029",
+      "w043",
+      "w044",
+      "s001",
+      "w001",
+      "w002"
+     ],
+     "how_zh": "這幾句和單字來自前面的課：先看中文，試著說出英文，再按播放對答案。"
+    },
+    {
+     "type": "shadow",
+     "L": "L5",
+     "minutes": 3,
+     "sentence_ids": [
+      "s058",
+      "s060"
+     ],
+     "how_zh": "每句做三步：聽一次 → 跟著一起唸 → 再聽一次對照，做完自己打勾。"
+    }
+   ]
+  },
+  {
+   "no": 16,
+   "id": "W3D4",
+   "week": 3,
+   "day": 4,
+   "scenario": "emergency",
+   "title_zh": "班機延誤",
+   "minutes": 15,
+   "words": [
+    {
+     "id": "w091",
+     "en": "flight",
+     "zh": "班機"
+    },
+    {
+     "id": "w092",
+     "en": "delayed",
+     "zh": "延誤的"
+    },
+    {
+     "id": "w093",
+     "en": "canceled",
+     "zh": "取消的"
+    },
+    {
+     "id": "w094",
+     "en": "change",
+     "zh": "更改"
+    },
+    {
+     "id": "w095",
+     "en": "connection",
+     "zh": "轉機"
+    },
+    {
+     "id": "w096",
+     "en": "another",
+     "zh": "另一個"
+    }
+   ],
+   "sentences": [
+    {
+     "id": "s061",
+     "en": "My flight is delayed.",
+     "zh": "我的班機延誤了。"
+    },
+    {
+     "id": "s062",
+     "en": "My flight was canceled.",
+     "zh": "我的班機被取消了。"
+    },
+    {
+     "id": "s063",
+     "en": "Can I change to another flight?",
+     "zh": "我可以改搭別的班機嗎？"
+    },
+    {
+     "id": "s064",
+     "en": "I will miss my connection.",
+     "zh": "我會趕不上轉機。"
+    }
+   ],
+   "segments": [
+    {
+     "type": "listen",
+     "L": "L1",
+     "note": "理論，學界有爭議；本課程只用它當設計參考：先聽懂再開口。",
+     "minutes": 5,
+     "scene_zh": "看到看板顯示延誤或取消，到櫃檯詢問改票。",
+     "how_zh": "先讀情境，每句按播放聽 3 次，看中文確認意思；這一段不用開口。",
+     "sentence_ids": [
+      "s061",
+      "s062",
+      "s063",
+      "s064"
+     ],
+     "word_ids": [
+      "w091",
+      "w092",
+      "w093",
+      "w094",
+      "w095",
+      "w096"
+     ]
+    },
+    {
+     "type": "phonics",
+     "L": "L2",
+     "note": "證據來自英語母語兒童，用在成人外語學習者屬推論。",
+     "minutes": 3,
+     "pattern": "u_e 長音 /juː/",
+     "hint_zh": "字尾 e 不發音，u 唸成字母名稱「優」",
+     "examples": [
+      "cute",
+      "huge",
+      "use",
+      "tube"
+     ],
+     "how_zh": "看字母組合，聽例字，再自己小聲唸一遍。"
+    },
+    {
+     "type": "review",
+     "L": "L3",
+     "minutes": 4,
+     "from_lessons": [
+      15,
+      13,
+      9,
+      2
+     ],
+     "item_ids": [
+      "s057",
+      "w085",
+      "w086",
+      "s049",
+      "w073",
+      "w074",
+      "s033",
+      "w049",
+      "w050",
+      "s005",
+      "w007",
+      "w008"
+     ],
+     "how_zh": "這幾句和單字來自前面的課：先看中文，試著說出英文，再按播放對答案。"
+    },
+    {
+     "type": "shadow",
+     "L": "L5",
+     "minutes": 3,
+     "sentence_ids": [
+      "s062",
+      "s064"
+     ],
+     "how_zh": "每句做三步：聽一次 → 跟著一起唸 → 再聽一次對照，做完自己打勾。"
+    }
+   ]
+  },
+  {
+   "no": 17,
+   "id": "W3D5",
+   "week": 3,
+   "day": 5,
+   "scenario": "emergency",
+   "title_zh": "房間有問題",
+   "minutes": 15,
+   "words": [
+    {
+     "id": "w097",
+     "en": "towel",
+     "zh": "毛巾"
+    },
+    {
+     "id": "w098",
+     "en": "light",
+     "zh": "燈"
+    },
+    {
+     "id": "w099",
+     "en": "broken",
+     "zh": "壞掉的"
+    },
+    {
+     "id": "w100",
+     "en": "noisy",
+     "zh": "吵的"
+    },
+    {
+     "id": "w101",
+     "en": "toilet",
+     "zh": "馬桶"
+    },
+    {
+     "id": "w102",
+     "en": "more",
+     "zh": "更多"
+    }
+   ],
+   "sentences": [
+    {
+     "id": "s065",
+     "en": "The light is broken.",
+     "zh": "燈壞了。"
+    },
+    {
+     "id": "s066",
+     "en": "The room is too noisy.",
+     "zh": "房間太吵了。"
+    },
+    {
+     "id": "s067",
+     "en": "Can I have more towels?",
+     "zh": "可以多給我幾條毛巾嗎？"
+    },
+    {
+     "id": "s068",
+     "en": "The toilet doesn't work.",
+     "zh": "馬桶不能用。"
+    }
+   ],
+   "segments": [
+    {
+     "type": "listen",
+     "L": "L1",
+     "note": "理論，學界有爭議；本課程只用它當設計參考：先聽懂再開口。",
+     "minutes": 5,
+     "scene_zh": "飯店房間燈壞了、太吵、缺毛巾，打電話給櫃檯。",
+     "how_zh": "先讀情境，每句按播放聽 3 次，看中文確認意思；這一段不用開口。",
+     "sentence_ids": [
+      "s065",
+      "s066",
+      "s067",
+      "s068"
+     ],
+     "word_ids": [
+      "w097",
+      "w098",
+      "w099",
+      "w100",
+      "w101",
+      "w102"
+     ]
+    },
+    {
+     "type": "phonics",
+     "L": "L2",
+     "note": "證據來自英語母語兒童，用在成人外語學習者屬推論。",
+     "minutes": 3,
+     "pattern": "ee /iː/",
+     "hint_zh": "兩個 e 唸長長的「衣」",
+     "examples": [
+      "see",
+      "free",
+      "need",
+      "sleep"
+     ],
+     "how_zh": "看字母組合，聽例字，再自己小聲唸一遍。"
+    },
+    {
+     "type": "review",
+     "L": "L3",
+     "minutes": 4,
+     "from_lessons": [
+      16,
+      14,
+      10,
+      3
+     ],
+     "item_ids": [
+      "s061",
+      "w091",
+      "w092",
+      "s053",
+      "w079",
+      "w080",
+      "s037",
+      "w055",
+      "w056",
+      "s009",
+      "w013",
+      "w014"
+     ],
+     "how_zh": "這幾句和單字來自前面的課：先看中文，試著說出英文，再按播放對答案。"
+    },
+    {
+     "type": "shadow",
+     "L": "L5",
+     "minutes": 3,
+     "sentence_ids": [
+      "s066",
+      "s068"
+     ],
+     "how_zh": "每句做三步：聽一次 → 跟著一起唸 → 再聽一次對照，做完自己打勾。"
+    }
+   ]
+  },
+  {
+   "no": 18,
+   "id": "W3D6",
+   "week": 3,
+   "day": 6,
+   "scenario": "social",
+   "title_zh": "稱讚與邀約",
+   "minutes": 15,
+   "words": [
+    {
+     "id": "w103",
+     "en": "great",
+     "zh": "很棒的"
+    },
+    {
+     "id": "w104",
+     "en": "beautiful",
+     "zh": "美麗的"
+    },
+    {
+     "id": "w105",
+     "en": "join",
+     "zh": "加入"
+    },
+    {
+     "id": "w106",
+     "en": "tonight",
+     "zh": "今晚"
+    },
+    {
+     "id": "w107",
+     "en": "together",
+     "zh": "一起"
+    },
+    {
+     "id": "w108",
+     "en": "fun",
+     "zh": "好玩的"
+    }
+   ],
+   "sentences": [
+    {
+     "id": "s069",
+     "en": "That looks great!",
+     "zh": "看起來很棒！"
+    },
+    {
+     "id": "s070",
+     "en": "This place is beautiful.",
+     "zh": "這地方好美。"
+    },
+    {
+     "id": "s071",
+     "en": "Do you want to join us?",
+     "zh": "你要不要跟我們一起？"
+    },
+    {
+     "id": "s072",
+     "en": "That sounds fun!",
+     "zh": "聽起來很好玩！"
+    }
+   ],
+   "segments": [
+    {
+     "type": "listen",
+     "L": "L1",
+     "note": "理論，學界有爭議；本課程只用它當設計參考：先聽懂再開口。",
+     "minutes": 5,
+     "scene_zh": "跟聊得來的朋友說這裡好美，約他一起去玩。",
+     "how_zh": "先讀情境，每句按播放聽 3 次，看中文確認意思；這一段不用開口。",
+     "sentence_ids": [
+      "s069",
+      "s070",
+      "s071",
+      "s072"
+     ],
+     "word_ids": [
+      "w103",
+      "w104",
+      "w105",
+      "w106",
+      "w107",
+      "w108"
+     ]
+    },
+    {
+     "type": "phonics",
+     "L": "L2",
+     "note": "證據來自英語母語兒童，用在成人外語學習者屬推論。",
+     "minutes": 3,
+     "pattern": "ea /iː/",
+     "hint_zh": "ea 常唸長長的「衣」",
+     "examples": [
+      "eat",
+      "tea",
+      "sea",
+      "read"
+     ],
+     "how_zh": "看字母組合，聽例字，再自己小聲唸一遍。"
+    },
+    {
+     "type": "review",
+     "L": "L3",
+     "minutes": 4,
+     "from_lessons": [
+      17,
+      15,
+      11,
+      4
+     ],
+     "item_ids": [
+      "s065",
+      "w097",
+      "w098",
+      "s057",
+      "w085",
+      "w086",
+      "s041",
+      "w061",
+      "w062",
+      "s013",
+      "w019",
+      "w020"
+     ],
+     "how_zh": "這幾句和單字來自前面的課：先看中文，試著說出英文，再按播放對答案。"
+    },
+    {
+     "type": "shadow",
+     "L": "L5",
+     "minutes": 3,
+     "sentence_ids": [
+      "s070",
+      "s072"
+     ],
+     "how_zh": "每句做三步：聽一次 → 跟著一起唸 → 再聽一次對照，做完自己打勾。"
+    }
+   ]
+  },
+  {
+   "no": 19,
+   "id": "W4D1",
+   "week": 4,
+   "day": 1,
+   "scenario": "travel",
+   "title_zh": "觀光買門票",
+   "minutes": 15,
+   "words": [
+    {
+     "id": "w109",
+     "en": "museum",
+     "zh": "博物館"
+    },
+    {
+     "id": "w110",
+     "en": "adult",
+     "zh": "成人"
+    },
+    {
+     "id": "w111",
+     "en": "photo",
+     "zh": "照片"
+    },
+    {
+     "id": "w112",
+     "en": "close",
+     "zh": "關門"
+    },
+    {
+     "id": "w113",
+     "en": "tour",
+     "zh": "導覽"
+    },
+    {
+     "id": "w114",
+     "en": "open",
+     "zh": "開放"
+    }
+   ],
+   "sentences": [
+    {
+     "id": "s073",
+     "en": "Two adults, please.",
+     "zh": "兩張全票，謝謝。"
+    },
+    {
+     "id": "s074",
+     "en": "What time do you close?",
+     "zh": "你們幾點關門？"
+    },
+    {
+     "id": "s075",
+     "en": "Can I take photos here?",
+     "zh": "這裡可以拍照嗎？"
+    },
+    {
+     "id": "s076",
+     "en": "Is there a guided tour?",
+     "zh": "有導覽嗎？"
+    }
+   ],
+   "segments": [
+    {
+     "type": "listen",
+     "L": "L1",
+     "note": "理論，學界有爭議；本課程只用它當設計參考：先聽懂再開口。",
+     "minutes": 5,
+     "scene_zh": "在博物館或景點售票口買票、問營業時間。",
+     "how_zh": "先讀情境，每句按播放聽 3 次，看中文確認意思；這一段不用開口。",
+     "sentence_ids": [
+      "s073",
+      "s074",
+      "s075",
+      "s076"
+     ],
+     "word_ids": [
+      "w109",
+      "w110",
+      "w111",
+      "w112",
+      "w113",
+      "w114"
+     ]
+    },
+    {
+     "type": "phonics",
+     "L": "L2",
+     "note": "證據來自英語母語兒童，用在成人外語學習者屬推論。",
+     "minutes": 3,
+     "pattern": "ai /eɪ/",
+     "hint_zh": "ai 唸成字母 A 的名稱",
+     "examples": [
+      "rain",
+      "wait",
+      "mail",
+      "paint"
+     ],
+     "how_zh": "看字母組合，聽例字，再自己小聲唸一遍。"
+    },
+    {
+     "type": "review",
+     "L": "L3",
+     "minutes": 4,
+     "from_lessons": [
+      18,
+      16,
+      12,
+      5
+     ],
+     "item_ids": [
+      "s069",
+      "w103",
+      "w104",
+      "s061",
+      "w091",
+      "w092",
+      "s045",
+      "w067",
+      "w068",
+      "s017",
+      "w025",
+      "w026"
+     ],
+     "how_zh": "這幾句和單字來自前面的課：先看中文，試著說出英文，再按播放對答案。"
+    },
+    {
+     "type": "shadow",
+     "L": "L5",
+     "minutes": 3,
+     "sentence_ids": [
+      "s074",
+      "s076"
+     ],
+     "how_zh": "每句做三步：聽一次 → 跟著一起唸 → 再聽一次對照，做完自己打勾。"
+    }
+   ]
+  },
+  {
+   "no": 20,
+   "id": "W4D2",
+   "week": 4,
+   "day": 2,
+   "scenario": "travel",
+   "title_zh": "退稅與付款",
+   "minutes": 15,
+   "words": [
+    {
+     "id": "w115",
+     "en": "receipt",
+     "zh": "收據"
+    },
+    {
+     "id": "w116",
+     "en": "tax",
+     "zh": "稅"
+    },
+    {
+     "id": "w117",
+     "en": "refund",
+     "zh": "退款"
+    },
+    {
+     "id": "w118",
+     "en": "credit card",
+     "zh": "信用卡"
+    },
+    {
+     "id": "w119",
+     "en": "total",
+     "zh": "總共"
+    },
+    {
+     "id": "w120",
+     "en": "coins",
+     "zh": "硬幣"
+    }
+   ],
+   "sentences": [
+    {
+     "id": "s077",
+     "en": "Can I get a tax refund?",
+     "zh": "可以退稅嗎？"
+    },
+    {
+     "id": "s078",
+     "en": "Can I have a receipt?",
+     "zh": "可以給我收據嗎？"
+    },
+    {
+     "id": "s079",
+     "en": "What's the total?",
+     "zh": "總共多少？"
+    },
+    {
+     "id": "s080",
+     "en": "Do you take credit cards?",
+     "zh": "你們收信用卡嗎？"
+    }
+   ],
+   "segments": [
+    {
+     "type": "listen",
+     "L": "L1",
+     "note": "理論，學界有爭議；本課程只用它當設計參考：先聽懂再開口。",
+     "minutes": 5,
+     "scene_zh": "結帳時問總額、要收據、詢問退稅。",
+     "how_zh": "先讀情境，每句按播放聽 3 次，看中文確認意思；這一段不用開口。",
+     "sentence_ids": [
+      "s077",
+      "s078",
+      "s079",
+      "s080"
+     ],
+     "word_ids": [
+      "w115",
+      "w116",
+      "w117",
+      "w118",
+      "w119",
+      "w120"
+     ]
+    },
+    {
+     "type": "phonics",
+     "L": "L2",
+     "note": "證據來自英語母語兒童，用在成人外語學習者屬推論。",
+     "minutes": 3,
+     "pattern": "ay /eɪ/",
+     "hint_zh": "字尾 ay 也唸成字母 A 的名稱",
+     "examples": [
+      "day",
+      "pay",
+      "say",
+      "way"
+     ],
+     "how_zh": "看字母組合，聽例字，再自己小聲唸一遍。"
+    },
+    {
+     "type": "review",
+     "L": "L3",
+     "minutes": 4,
+     "from_lessons": [
+      19,
+      17,
+      13,
+      6
+     ],
+     "item_ids": [
+      "s073",
+      "w109",
+      "w110",
+      "s065",
+      "w097",
+      "w098",
+      "s049",
+      "w073",
+      "w074",
+      "s021",
+      "w031",
+      "w032"
+     ],
+     "how_zh": "這幾句和單字來自前面的課：先看中文，試著說出英文，再按播放對答案。"
+    },
+    {
+     "type": "shadow",
+     "L": "L5",
+     "minutes": 3,
+     "sentence_ids": [
+      "s078",
+      "s080"
+     ],
+     "how_zh": "每句做三步：聽一次 → 跟著一起唸 → 再聽一次對照，做完自己打勾。"
+    }
+   ]
+  },
+  {
+   "no": 21,
+   "id": "W4D3",
+   "week": 4,
+   "day": 3,
+   "scenario": "emergency",
+   "title_zh": "錢包被偷報警",
+   "minutes": 15,
+   "words": [
+    {
+     "id": "w121",
+     "en": "police",
+     "zh": "警察"
+    },
+    {
+     "id": "w122",
+     "en": "stolen",
+     "zh": "被偷的"
+    },
+    {
+     "id": "w123",
+     "en": "report",
+     "zh": "報案；報告"
+    },
+    {
+     "id": "w124",
+     "en": "call",
+     "zh": "打電話；叫"
+    },
+    {
+     "id": "w125",
+     "en": "insurance",
+     "zh": "保險"
+    },
+    {
+     "id": "w126",
+     "en": "now",
+     "zh": "現在"
+    }
+   ],
+   "sentences": [
+    {
+     "id": "s081",
+     "en": "Please call the police!",
+     "zh": "請叫警察！"
+    },
+    {
+     "id": "s082",
+     "en": "My wallet was stolen.",
+     "zh": "我的錢包被偷了。"
+    },
+    {
+     "id": "s083",
+     "en": "I want to report a theft.",
+     "zh": "我要報案，東西被偷了。"
+    },
+    {
+     "id": "s084",
+     "en": "I need a police report for insurance.",
+     "zh": "我需要報案證明申請保險。"
+    }
+   ],
+   "segments": [
+    {
+     "type": "listen",
+     "L": "L1",
+     "note": "理論，學界有爭議；本課程只用它當設計參考：先聽懂再開口。",
+     "minutes": 5,
+     "scene_zh": "發現錢包被偷，請人叫警察、到警局報案拿證明。",
+     "how_zh": "先讀情境，每句按播放聽 3 次，看中文確認意思；這一段不用開口。",
+     "sentence_ids": [
+      "s081",
+      "s082",
+      "s083",
+      "s084"
+     ],
+     "word_ids": [
+      "w121",
+      "w122",
+      "w123",
+      "w124",
+      "w125",
+      "w126"
+     ]
+    },
+    {
+     "type": "phonics",
+     "L": "L2",
+     "note": "證據來自英語母語兒童，用在成人外語學習者屬推論。",
+     "minutes": 3,
+     "pattern": "oa /oʊ/",
+     "hint_zh": "oa 唸成「歐」",
+     "examples": [
+      "boat",
+      "coat",
+      "road",
+      "soap"
+     ],
+     "how_zh": "看字母組合，聽例字，再自己小聲唸一遍。"
+    },
+    {
+     "type": "review",
+     "L": "L3",
+     "minutes": 4,
+     "from_lessons": [
+      20,
+      18,
+      14,
+      7
+     ],
+     "item_ids": [
+      "s077",
+      "w115",
+      "w116",
+      "s069",
+      "w103",
+      "w104",
+      "s053",
+      "w079",
+      "w080",
+      "s025",
+      "w037",
+      "w038"
+     ],
+     "how_zh": "這幾句和單字來自前面的課：先看中文，試著說出英文，再按播放對答案。"
+    },
+    {
+     "type": "shadow",
+     "L": "L5",
+     "minutes": 3,
+     "sentence_ids": [
+      "s082",
+      "s084"
+     ],
+     "how_zh": "每句做三步：聽一次 → 跟著一起唸 → 再聽一次對照，做完自己打勾。"
+    }
+   ]
+  },
+  {
+   "no": 22,
+   "id": "W4D4",
+   "week": 4,
+   "day": 4,
+   "scenario": "emergency",
+   "title_zh": "迷路求助",
+   "minutes": 15,
+   "words": [
+    {
+     "id": "w127",
+     "en": "address",
+     "zh": "地址"
+    },
+    {
+     "id": "w128",
+     "en": "far",
+     "zh": "遠的"
+    },
+    {
+     "id": "w129",
+     "en": "walk",
+     "zh": "走路"
+    },
+    {
+     "id": "w130",
+     "en": "taxi",
+     "zh": "計程車"
+    },
+    {
+     "id": "w131",
+     "en": "safe",
+     "zh": "安全的"
+    },
+    {
+     "id": "w132",
+     "en": "way",
+     "zh": "路；方向"
+    }
+   ],
+   "sentences": [
+    {
+     "id": "s085",
+     "en": "I'm lost.",
+     "zh": "我迷路了。"
+    },
+    {
+     "id": "s086",
+     "en": "How do I get to this address?",
+     "zh": "我要怎麼去這個地址？"
+    },
+    {
+     "id": "s087",
+     "en": "Is it far from here?",
+     "zh": "離這裡遠嗎？"
+    },
+    {
+     "id": "s088",
+     "en": "Can you call a taxi for me?",
+     "zh": "可以幫我叫計程車嗎？"
+    }
+   ],
+   "segments": [
+    {
+     "type": "listen",
+     "L": "L1",
+     "note": "理論，學界有爭議；本課程只用它當設計參考：先聽懂再開口。",
+     "minutes": 5,
+     "scene_zh": "天黑了找不到住處，拿地址問路或請人叫計程車。",
+     "how_zh": "先讀情境，每句按播放聽 3 次，看中文確認意思；這一段不用開口。",
+     "sentence_ids": [
+      "s085",
+      "s086",
+      "s087",
+      "s088"
+     ],
+     "word_ids": [
+      "w127",
+      "w128",
+      "w129",
+      "w130",
+      "w131",
+      "w132"
+     ]
+    },
+    {
+     "type": "phonics",
+     "L": "L2",
+     "note": "證據來自英語母語兒童，用在成人外語學習者屬推論。",
+     "minutes": 3,
+     "pattern": "ow /oʊ/",
+     "hint_zh": "字尾 ow 常唸成「歐」",
+     "examples": [
+      "snow",
+      "slow",
+      "show",
+      "low"
+     ],
+     "how_zh": "看字母組合，聽例字，再自己小聲唸一遍。"
+    },
+    {
+     "type": "review",
+     "L": "L3",
+     "minutes": 4,
+     "from_lessons": [
+      21,
+      19,
+      15,
+      8
+     ],
+     "item_ids": [
+      "s081",
+      "w121",
+      "w122",
+      "s073",
+      "w109",
+      "w110",
+      "s057",
+      "w085",
+      "w086",
+      "s029",
+      "w043",
+      "w044"
+     ],
+     "how_zh": "這幾句和單字來自前面的課：先看中文，試著說出英文，再按播放對答案。"
+    },
+    {
+     "type": "shadow",
+     "L": "L5",
+     "minutes": 3,
+     "sentence_ids": [
+      "s086",
+      "s088"
+     ],
+     "how_zh": "每句做三步：聽一次 → 跟著一起唸 → 再聽一次對照，做完自己打勾。"
+    }
+   ]
+  },
+  {
+   "no": 23,
+   "id": "W4D5",
+   "week": 4,
+   "day": 5,
+   "scenario": "social",
+   "title_zh": "交換聯絡方式",
+   "minutes": 15,
+   "words": [
+    {
+     "id": "w133",
+     "en": "number",
+     "zh": "號碼"
+    },
+    {
+     "id": "w134",
+     "en": "message",
+     "zh": "訊息"
+    },
+    {
+     "id": "w135",
+     "en": "add",
+     "zh": "加入"
+    },
+    {
+     "id": "w136",
+     "en": "app",
+     "zh": "應用程式"
+    },
+    {
+     "id": "w137",
+     "en": "touch",
+     "zh": "聯絡（keep in touch）"
+    },
+    {
+     "id": "w138",
+     "en": "pictures",
+     "zh": "照片"
+    }
+   ],
+   "sentences": [
+    {
+     "id": "s089",
+     "en": "Can I add you on the app?",
+     "zh": "我可以在 app 上加你嗎？"
+    },
+    {
+     "id": "s090",
+     "en": "Send me a message.",
+     "zh": "傳訊息給我。"
+    },
+    {
+     "id": "s091",
+     "en": "Let's keep in touch.",
+     "zh": "我們保持聯絡吧。"
+    },
+    {
+     "id": "s092",
+     "en": "I'll send you the pictures.",
+     "zh": "我會把照片傳給你。"
+    }
+   ],
+   "segments": [
+    {
+     "type": "listen",
+     "L": "L1",
+     "note": "理論，學界有爭議；本課程只用它當設計參考：先聽懂再開口。",
+     "minutes": 5,
+     "scene_zh": "旅途中交到朋友，互加聯絡方式、說好傳照片。",
+     "how_zh": "先讀情境，每句按播放聽 3 次，看中文確認意思；這一段不用開口。",
+     "sentence_ids": [
+      "s089",
+      "s090",
+      "s091",
+      "s092"
+     ],
+     "word_ids": [
+      "w133",
+      "w134",
+      "w135",
+      "w136",
+      "w137",
+      "w138"
+     ]
+    },
+    {
+     "type": "phonics",
+     "L": "L2",
+     "note": "證據來自英語母語兒童，用在成人外語學習者屬推論。",
+     "minutes": 3,
+     "pattern": "ar /ɑr/",
+     "hint_zh": "a 後面接 r，捲舌的「阿兒」",
+     "examples": [
+      "car",
+      "park",
+      "star",
+      "card"
+     ],
+     "how_zh": "看字母組合，聽例字，再自己小聲唸一遍。"
+    },
+    {
+     "type": "review",
+     "L": "L3",
+     "minutes": 4,
+     "from_lessons": [
+      22,
+      20,
+      16,
+      9
+     ],
+     "item_ids": [
+      "s085",
+      "w127",
+      "w128",
+      "s077",
+      "w115",
+      "w116",
+      "s061",
+      "w091",
+      "w092",
+      "s033",
+      "w049",
+      "w050"
+     ],
+     "how_zh": "這幾句和單字來自前面的課：先看中文，試著說出英文，再按播放對答案。"
+    },
+    {
+     "type": "shadow",
+     "L": "L5",
+     "minutes": 3,
+     "sentence_ids": [
+      "s090",
+      "s092"
+     ],
+     "how_zh": "每句做三步：聽一次 → 跟著一起唸 → 再聽一次對照，做完自己打勾。"
+    }
+   ]
+  },
+  {
+   "no": 24,
+   "id": "W4D6",
+   "week": 4,
+   "day": 6,
+   "scenario": "social",
+   "title_zh": "道別與感謝",
+   "minutes": 15,
+   "words": [
+    {
+     "id": "w139",
+     "en": "goodbye",
+     "zh": "再見"
+    },
+    {
+     "id": "w140",
+     "en": "everything",
+     "zh": "一切"
+    },
+    {
+     "id": "w141",
+     "en": "kind",
+     "zh": "親切的"
+    },
+    {
+     "id": "w142",
+     "en": "wonderful",
+     "zh": "很棒的"
+    },
+    {
+     "id": "w143",
+     "en": "someday",
+     "zh": "總有一天"
+    },
+    {
+     "id": "w144",
+     "en": "care",
+     "zh": "照顧（take care 保重）"
+    }
+   ],
+   "sentences": [
+    {
+     "id": "s093",
+     "en": "Thank you for everything.",
+     "zh": "謝謝你做的一切。"
+    },
+    {
+     "id": "s094",
+     "en": "You were so kind.",
+     "zh": "你人真好。"
+    },
+    {
+     "id": "s095",
+     "en": "I had a wonderful time.",
+     "zh": "我玩得很開心。"
+    },
+    {
+     "id": "s096",
+     "en": "Take care, see you someday!",
+     "zh": "保重，有一天再見！"
+    }
+   ],
+   "segments": [
+    {
+     "type": "listen",
+     "L": "L1",
+     "note": "理論，學界有爭議；本課程只用它當設計參考：先聽懂再開口。",
+     "minutes": 5,
+     "scene_zh": "旅程最後一天，跟幫過你的人道謝、說再見。",
+     "how_zh": "先讀情境，每句按播放聽 3 次，看中文確認意思；這一段不用開口。",
+     "sentence_ids": [
+      "s093",
+      "s094",
+      "s095",
+      "s096"
+     ],
+     "word_ids": [
+      "w139",
+      "w140",
+      "w141",
+      "w142",
+      "w143",
+      "w144"
+     ]
+    },
+    {
+     "type": "phonics",
+     "L": "L2",
+     "note": "證據來自英語母語兒童，用在成人外語學習者屬推論。",
+     "minutes": 3,
+     "pattern": "or /ɔr/",
+     "hint_zh": "o 後面接 r，捲舌的「歐兒」",
+     "examples": [
+      "for",
+      "short",
+      "corn",
+      "sport"
+     ],
+     "how_zh": "看字母組合，聽例字，再自己小聲唸一遍。"
+    },
+    {
+     "type": "review",
+     "L": "L3",
+     "minutes": 4,
+     "from_lessons": [
+      23,
+      21,
+      17,
+      10
+     ],
+     "item_ids": [
+      "s089",
+      "w133",
+      "w134",
+      "s081",
+      "w121",
+      "w122",
+      "s065",
+      "w097",
+      "w098",
+      "s037",
+      "w055",
+      "w056"
+     ],
+     "how_zh": "這幾句和單字來自前面的課：先看中文，試著說出英文，再按播放對答案。"
+    },
+    {
+     "type": "shadow",
+     "L": "L5",
+     "minutes": 3,
+     "sentence_ids": [
+      "s094",
+      "s096"
+     ],
+     "how_zh": "每句做三步：聽一次 → 跟著一起唸 → 再聽一次對照，做完自己打勾。"
+    }
+   ]
+  }
+ ]
+}
