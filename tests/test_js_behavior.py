@@ -44,6 +44,16 @@ class JsBehaviorTest(unittest.TestCase):
         self.assertTrue(r["disabled"])
         self.assertEqual(r["spoken"], 0)
 
+    def test_listen_mask_toggle(self):
+        m = self.out["listenMask"]
+        self.assertEqual(m["total"], 10)  # 4 句＋6 個單字
+        self.assertEqual(m["before"], 0, "聽懂段預設不遮（先聽懂）")
+        self.assertEqual(m["hidden"], 10)
+        self.assertEqual(m["label1"], "顯示英文")
+        self.assertEqual(m["after"], 0)
+        self.assertEqual(m["label2"], "遮住英文")
+        self.assertEqual(m["spoken"], 0)
+
     def test_voiceschanged_via_add_event_listener(self):
         self.assertEqual(self.out["voicesListenerCount"], 1)
         self.assertEqual(self.out["voicesAfterChange"][0]["voice"], "en-US")

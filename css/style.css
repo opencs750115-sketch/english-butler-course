@@ -87,3 +87,4 @@ button.finish { width: 100%; margin: 12px 0; background: #36c; color: #fff; }
 }
 button.reveal { background: #fff; }
 button:disabled { opacity: 0.5; }
+button.mask-toggle { margin: 4px 0 8px; background: #fff; }

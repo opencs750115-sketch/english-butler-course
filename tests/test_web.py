@@ -166,6 +166,12 @@ class MobileUiTest(unittest.TestCase):
         load = self.app[self.app.index("function loadProgress()"):self.app.index("function saveProgress(")]
         self.assertEqual(load.count("try {"), 2, "取值與 JSON 解析都要包 try")
 
+    def test_listen_mask_toggle(self):
+        # F2：聽懂段也能遮住英文，按鈕文字與 Issue 做法一致
+        self.assertIn('el("button", "mask-toggle", "遮住英文")', self.app)
+        self.assertIn('"顯示英文" : "遮住英文"', self.app)
+        self.assertIn("listenRows.push(r)", self.app)
+
     def test_review_masked(self):
         self.assertIn("itemRow(items[id], true)", self.app)
         self.assertIn('"顯示英文"', self.app)
@@ -179,8 +185,14 @@ class ReadmeTest(unittest.TestCase):
     def test_learner_guide(self):
         t = read(os.path.join(ROOT, "README.md"))
         self.assertIn("學習者使用說明", t)
-        self.assertIn("入口網址", t)
-        self.assertIn(".github.io/english-butler-course/", t)
+        # F4：入口改成從每日任務 Issue 的課程連結進入，不放佔位網址
+        self.assertIn("從管家每日任務 Issue 裡的「課程連結」進入", t)
+        self.assertNotIn("github.io", t)
+        self.assertNotIn("（GitHub 帳號）", t)
+        self.assertNotIn("入口網址", t)
+        guide = t[t.index("學習者使用說明"):t.index("給維護者")]
+        self.assertNotRegex(guide, r"https?://")
+        self.assertIn("課程連結進入，點「回課表」", guide)
         self.assertIn("靜音開關", t)
         self.assertIn("加入主畫面", t)
         self.assertIn("Close", t)

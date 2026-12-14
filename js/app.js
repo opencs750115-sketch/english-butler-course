@@ -94,6 +94,7 @@
     txt.appendChild(en);
     txt.appendChild(el("div", "zh", item.zh));
     row.appendChild(txt);
+    row.enEl = en;
     if (masked) {
       var show = el("button", "reveal", "顯示英文");
       show.type = "button";
@@ -162,9 +163,23 @@
       sec.appendChild(el("p", "how", seg.how_zh));
       if (seg.type === "listen") {
         sec.appendChild(el("p", "scene", "情境：" + seg.scene_zh));
-        seg.sentence_ids.forEach(function (id) { sec.appendChild(itemRow(items[id])); });
+        var listenRows = [];
+        var maskBtn = el("button", "mask-toggle", "遮住英文");
+        maskBtn.type = "button";
+        maskBtn.setAttribute("aria-pressed", "false");
+        maskBtn.addEventListener("click", function () {
+          var hide = maskBtn.getAttribute("aria-pressed") !== "true";
+          listenRows.forEach(function (r) {
+            r.enEl.className = hide ? "en masked" : "en";
+            if (hide) { r.enEl.setAttribute("aria-hidden", "true"); } else { r.enEl.removeAttribute("aria-hidden"); }
+          });
+          maskBtn.setAttribute("aria-pressed", hide ? "true" : "false");
+          maskBtn.textContent = hide ? "顯示英文" : "遮住英文";
+        });
+        sec.appendChild(maskBtn);
+        seg.sentence_ids.forEach(function (id) { var r = itemRow(items[id]); listenRows.push(r); sec.appendChild(r); });
         sec.appendChild(el("h3", null, "今天的單字"));
-        seg.word_ids.forEach(function (id) { sec.appendChild(itemRow(items[id])); });
+        seg.word_ids.forEach(function (id) { var r = itemRow(items[id]); listenRows.push(r); sec.appendChild(r); });
       } else if (seg.type === "phonics") {
         sec.appendChild(el("p", "pattern", seg.pattern + "：" + seg.hint_zh));
         seg.examples.forEach(function (w) { sec.appendChild(itemRow({ en: w, zh: "" })); });

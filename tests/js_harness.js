@@ -105,6 +105,21 @@ async function run(opts) {
     out.reveal = { before, after: en.className, disabled: rev.disabled, spoken: r.spoken.length };
   }
 
+  // 3b. 聽懂段「遮住英文」切換：遮住全部句子與單字，再按一次恢復
+  {
+    const r = await run({ no: 5 });
+    const seg = all(r.root, (e) => e.className === "seg")[0];
+    const btn = all(seg, (e) => e.className === "mask-toggle")[0];
+    const ens = () => all(seg, (e) => typeof e.className === "string" && /^en( |$)/.test(e.className));
+    const before = ens().filter((e) => e.className === "en masked").length;
+    r.click(btn);
+    const hidden = ens().filter((e) => e.className === "en masked").length;
+    const label1 = btn.textContent;
+    r.click(btn);
+    const after = ens().filter((e) => e.className === "en masked").length;
+    out.listenMask = { total: ens().length, before, hidden, after, label1, label2: btn.textContent, spoken: r.spoken.length };
+  }
+
   // 4. voiceschanged：一開始沒有語音，之後才載入 → 用 addEventListener 註冊並選到 en-US
   {
     const r = await run({ no: 1, voices: [] });

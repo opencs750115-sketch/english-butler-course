@@ -78,6 +78,12 @@ class SchemaTest(unittest.TestCase):
             ph = [x for x in s["segments"] if x["type"] == "phonics"][0]
             self.assertNotIn("/tjuːb/", ph["hint_zh"])
 
+    def test_listen_how_mentions_mask(self):
+        for l in self.lessons:
+            ls = [s for s in l["segments"] if s["type"] == "listen"][0]
+            self.assertIn("「遮住英文」", ls["how_zh"], l["no"])
+            self.assertIn("「顯示英文」", ls["how_zh"], l["no"])
+
     def test_review_direction_consistent(self):
         # F5：所有課（含第 1 課）都是「看中文、說英文」，英文先遮住
         for l in self.lessons:
